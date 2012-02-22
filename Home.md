@@ -2,7 +2,7 @@ CloudCoder is a web-based programming exercise system.  It is designed to allow 
 
 Currently, exercises in Java, Python, and C/C++ are supported.
 
-Documentation is somewhat sparse at the moment.  The README.txt in the CloudCoder project describes how to configure, build, and install CloudCoder.  The CloudCoderImporter project has two examples of C/C++ problems specified in XML files.
+Documentation is somewhat sparse at the moment.  The README.txt in the CloudCoder project describes how to configure, build, and install CloudCoder.  The CloudCoderTools project has two examples of C/C++ problems specified in XML files, and a program that allows you to import problems into the database.
 
 If you are interested in using CloudCoder, drop me a line at [dhovemey@ycp.edu](mailto:dhovemey@ycp.edu).
 
