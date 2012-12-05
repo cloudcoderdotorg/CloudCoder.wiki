@@ -140,3 +140,33 @@ Success!
 **Step 7**. Start CloudCoder webapp and builder.  Run the program **Builder2** in the **CloudCoderBuilder2** project (it's in the package that ends with **.server**); this is the component that builds and tests submissions.  Then, right click on **CloudCoder.gwt.xml** in the **org.cloudcoder.app** package in the **CloudCoder** project, then choose Run As &rarr; Web Application; this starts the web application in development mode.  You should see a URL in the **Development Mode** tab.
 
 **Step 8**. Copy the development mode URL into your web browser.  You will probably need to install the GWT development mode plugin.  When you see the login screen, enter your CloudCoder username and password and you should be in business.
+
+# Overview of the projects
+
+CloudCoder consists of a number of Eclipse projects.
+
+**CloudCoder** - this is the webapp, which is implemented in GWT.  It includes both the client-side and server-side code.
+
+**CloudCoderBuilder** - old implementation of the builder, which is the component that builds and tests submissions.  Obsolete, will be removed in the future.
+
+**CloudCoderBuilder2** - new implementatino of the builder.
+
+**CloudCoderJetty** - the [Jetty](http://www.eclipse.org/jetty/) web application server and support code.
+
+**CloudCoderLogging** - jarfiles needed for logging by various projects.
+
+**CloudCoderModelClasses** - the core model classes, shared by the client side (GWT) code, server side code, and other components (such as the builder).
+
+**CloudCoderModelClassesJSON** - serialization and deserialization of model classes using the JSON format.
+
+**CloudCoderModelClassesPersistence** - the persistence layer: support for storing model objects in the database, retrieving them, etc.
+
+**CloudCoderModelClassesTest** - JUnit test cases for the model classes.
+
+**CloudCoderRepository** - the exercise repository webapp.
+
+**CloudCoderRepositoryWebServer** - support for building and deploying the exercise repository webapp as a single jarfile.
+
+**CloudCoderTools** - obsolete, will be removed in the future.
+
+**CloudCoderWebsServer** - support for building and deploying the CloudCoder webapp as a single jarfile.
