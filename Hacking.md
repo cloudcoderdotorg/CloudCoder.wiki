@@ -5,3 +5,5 @@ Despite the length of the instructions below, getting CloudCoder running on a de
 # Pages of interest
 
 [[GettingStarted]] - setting up a development environment for hacking on CloudCoder
+
+[[EclipseProjects]] - overview of the various Eclipse projects in the CloudCoder repository
