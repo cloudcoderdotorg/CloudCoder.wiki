@@ -12,7 +12,7 @@ This page has information for people who are interested in hacking on CloudCoder
 
 **Step 5**. Create an initial **cloudcoder.properties** file by running the command **./configure.pl** in the top-level directory.  Here is an example run:
 
-```
+```text
 Welcome to the CloudCoder configuration script!
 Please enter the information needed to configure CloudCoder for your system.
 You can just hit enter to accept the default value (if there is one).
