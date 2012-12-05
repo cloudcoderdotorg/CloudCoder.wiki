@@ -8,7 +8,7 @@ This page has information for people who are interested in hacking on CloudCoder
 
 **Step 3**. Import your local repository and the projects it contains into Eclipse.  (File &rarr; Import &rarr; Projects from Git &rarr; Local, select the repository directory, and import all projects from it).  Note that you will need to have the [Google Plugin for Eclipse](https://developers.google.com/eclipse/) installed.  Only GWT is required (you can leave out the Android and Google App Engine components.)
 
-**Step 4**. Your development computer should have MySQL server running.  The "root" account should have username "root".  (This matches the default development configuration settings.)  On Ubuntu, just install **mysql-server**.  On a Mac, you can use MAMP.  (We have not tried running CloudCoder on Windows.)
+**Step 4**. Your development computer should have MySQL server running.  The "root" account should have username "root".  (This matches the default development configuration settings.)  On Ubuntu, just install **mysql-server** and **mysql-client**.  On a Mac, you can use MAMP.  (We have not tried running CloudCoder on Windows.)
 
 **Step 5**. Create an initial **cloudcoder.properties** file by running the command **./configure.pl** in the top-level directory.  Here is an example run:
 
@@ -88,4 +88,49 @@ Should the CloudCoder web server accept connections only from localhost?
 Write configuration file (cloudcoder.properties)?
 [default: yes] ==> 
 Writing properties...Done!
+```
+
+**Step 6**. Create the webapp database by running the **CreateWebappDatabase** program as a Java application from the **CloudCoderModelObjectClassesPersistence** project.  You will enter some details about your CloudCoder account.  Example run:
+
+```text
+Please enter some information needed to configure the Cloudcoder
+database.  (Hit enter to accept a default value, if there is one.)
+Enter a username for your CloudCoder account: 
+[default: ] ==> dhovemey
+Enter a password for your CloudCoder account
+[default: ] ==> muffin
+What is your first name?
+[default: ] ==> David
+What is your last name?
+[default: ] ==> Hovemeyer
+What is your email address?
+[default: ] ==> dhovemey@ycp.edu
+What is your website URL?
+[default: ] ==> http://faculty.ycp.edu/~dhovemey
+What is your institution name (e.g, 'Unseen University')?
+[default: ] ==> localhost
+Enter the URL of the exercise repository
+[default: https://cloudcoder.org/repo] ==> 
+Warning: loading cloudcoder.properties from filesystem
+Creating database
+Creating schema version table...
+Creating table cc_changes
+Creating table cc_configuration_settings
+Creating table cc_courses
+Creating table cc_course_registrations
+Creating table cc_events
+Creating table cc_problems
+Creating table cc_submission_receipts
+Creating table cc_terms
+Creating table cc_test_cases
+Creating table cc_test_results
+Creating table cc_users
+Adding configuration settings...
+Creating terms...
+Creating demo course...
+Creating initial user...
+Registering initial user for demo course...
+Creating hello, world problem in demo course...
+Creating test case for hello, world problem...
+Success!
 ```
