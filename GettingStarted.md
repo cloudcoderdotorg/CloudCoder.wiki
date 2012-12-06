@@ -137,6 +137,6 @@ Creating test case for hello, world problem...
 Success!
 ```
 
-**Step 7**. Start CloudCoder webapp and builder.  Run the program **Builder2** in the **CloudCoderBuilder2** project (it's in the package that ends with **.server**); this is the component that builds and tests submissions.  Then, right click on **CloudCoder.gwt.xml** in the **org.cloudcoder.app** package in the **CloudCoder** project, then choose Run As &rarr; Web Application; this starts the web application in development mode.  You should see a URL in the **Development Mode** tab.
+**Step 7**. Start CloudCoder webapp and builder.  Right-click on the **Builder2.java** in the **CloudCoderBuilder2** project (it's in the package that ends with **.server**) and choose Run As &rarr; Java Application; this is the component that builds and tests submissions.  Then, right click on **CloudCoder.gwt.xml** in the **org.cloudcoder.app** package in the **CloudCoder** project, then choose Run As &rarr; Web Application; this starts the web application in development mode.  You should see a URL in the **Development Mode** tab.
 
 **Step 8**. Copy the development mode URL into your web browser.  You will probably need to install the GWT development mode plugin.  When you see the login screen, enter your CloudCoder username and password and you should be in business.
