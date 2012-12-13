@@ -8,12 +8,12 @@
 ### Other helpful documents
 * [Commands to manage your CloudCoder installation](Commands)
 * [How to update CloudCoder with a new binary release](Update)
-* [cloudcoder.properties features explained](quickstart/cloudcoder.properties)
+* [cloudcoder.properties features explained](cloudcoder.properties-explained)
 
 ### Notes
 This Quickstart guide helps you configure and deploy CloudCoder as quickly as possible.  However:
 
-* Running CloudCoder directly (i.e. without configuring an apache reverse-proxy as detailed in the full [Getting Started](getstarted)) will not use SSL to connect to the server.
+* Running CloudCoder directly (i.e. without configuring an apache reverse-proxy as detailed in the [Full installation instructions](Fullinstall)) will not use SSL to connect to the server.
 * Running the webapp and builder on the same machine may not scale up.
 
 
