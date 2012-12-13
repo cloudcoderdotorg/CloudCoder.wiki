@@ -1,4 +1,4 @@
-This page has screenshots of CloudCoder.  Click on a screenshot to see a full-size image.
+This page has screenshots of CloudCoder.
 
 Working on a C Exercise:
 
