@@ -4,7 +4,7 @@
 	cloudcoder.db.passwd=cloudcoder
 	cloudcoder.db.databaseName=cloudcoderdb
 
-The MySQL username and password, and the name of the database that [you configured for MySQL previously](mysql.html).
+The MySQL username and password, and the name of the database that [you configured for MySQL previously](mysql).
 
 	cloudcoder.db.host=localhost
 	cloudcoder.db.portStr=:3306
@@ -47,7 +47,7 @@ The name of your institution.
 
 	cloudcoder.submitsvc.ssl.keystore=keystore.jks
 
-The name of the keystore containing a private key that will be used for secure communication between the Builder and Webapp.  When you [configure the webapp and builder](configure.html), you will be prompted to create a new keystore, which will automatically be copied into the appropriate location inside cloudcoderApp.jar and cloudcoderBuilder.jar.
+The name of the keystore containing a private key that will be used for secure communication between the Builder and Webapp.  When you [configure the webapp and builder](configure), you will be prompted to create a new keystore, which will automatically be copied into the appropriate location inside cloudcoderApp.jar and cloudcoderBuilder.jar.
 
 	cloudcoder.submitsvc.ssl.keystore.password=changeit
 
@@ -65,7 +65,7 @@ The path to read the cloudcoder webapp.  You should keep the default value.  If 
 
 	cloudcoder.webserver.localhostonly=false
 
-Only allow connections from localhost.  Should be false unless you have configured Apache to be a reverse proxy.  Must be false if you are using the [Quickstart guide](quickstart.html).
+Only allow connections from localhost.  Should be false unless you have configured Apache to be a reverse proxy.  Must be false if you are using the [Quickstart guide](quickstart).
 
 ### GWT settings
 
