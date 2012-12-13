@@ -16,7 +16,7 @@ before re-configuring a binary jarfile.
 
 Here is a [sample transcript of configuring the webapp and the builder](configure-transcript.txt).
 
-![Tip](../img/ktip.png) cloudcoderApp.jar configures both the webapp and
+![Tip](img/ktip.png) cloudcoderApp.jar configures both the webapp and
  the builder.
 
 ### Update the database tables
