@@ -1,4 +1,4 @@
-[Home](Home)
+[Home](wiki)
 
 [Screenshots](Screenshots)
 
