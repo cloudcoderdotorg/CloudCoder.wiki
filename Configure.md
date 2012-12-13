@@ -24,7 +24,7 @@ Create a _cloudcoder_ directory, and _cloudcoder/webapp_ and _cloudcoder/builder
 Put all 3 files you just downloaded into the _cloudcoder_ directory
 that you just created.
 
-Enter your configuration settings into cloudcoder.properties.  Here is [much more information about the cloudcoder.properties file](cloudcoder.properties.html) to help you do so.  The main things are to make sure that you set your database configuration information correctly.
+Enter your configuration settings into cloudcoder.properties.  Here is [much more information about the cloudcoder.properties file](cloudcoder.properties-explained) to help you do so.  The main things are to make sure that you set your database configuration information correctly.
 
 Store your configuration settings into the binaries by running this command:
 
