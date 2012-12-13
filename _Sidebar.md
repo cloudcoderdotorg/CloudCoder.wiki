@@ -1,12 +1,12 @@
-[Home](Home)
+[Home](wiki/Home)
 
-[Screenshots](Screenshots)
+[Screenshots](wiki/Screenshots)
 
-[Quickstart](Quickstart)
+[Quickstart](wiki/Quickstart)
 
-[Downloads (coming soon)](Downloads)
+[Downloads (coming soon)](wiki/Downloads)
 
-[Getstarted (coming soon)](Getstarted)
+[Getstarted (coming soon)](wiki/Getstarted)
 
 For more info (demo server, exercise repository, contributing to cloudcoder, etc): [cloudcoder.org](http://cloudcoder.org)
 
