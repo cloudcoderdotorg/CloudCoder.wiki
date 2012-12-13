@@ -2,17 +2,25 @@
 
 This page explains how to set up a development environment for hacking on CloudCoder.
 
-Despite the length of the instructions below, getting CloudCoder running on a development machine is pretty easy.  The only external requirements are Eclipse, the Google Eclipse plugin, and MySQL.
+Despite the length of the instructions below, getting CloudCoder running on a development machine is pretty easy.  The only external requirements (that aren't automatically downloaded) are Eclipse, the Google Eclipse plugin, and MySQL.
 
 **Step 1**. Visit the [project page](https://github.com/cloudcoderdotorg/CloudCoder) and fork the repository.
 
 **Step 2**. Clone your fork to produce a development repository on your development computer.
 
-**Step 3**. Import your local repository and the projects it contains into Eclipse.  (File &rarr; Import &rarr; Projects from Git &rarr; Local, select the repository directory, and import all projects from it).  Note that you will need to have the [Google Plugin for Eclipse](https://developers.google.com/eclipse/) installed.  Only GWT is required (you can leave out the Android and Google App Engine components.)
+**Step 3**. In the top level of your local **CloudCoder** repository, run the command
 
-**Step 4**. Your development computer should have MySQL server running.  The "root" account should have username "root".  (This matches the default development configuration settings.)  On Ubuntu, just install **mysql-server** and **mysql-client**.  On a Mac, you can use MAMP.  (We have not tried running CloudCoder on Windows.)
+```bash
+./fetchdeps.pl
+```
 
-**Step 5**. Create an initial **cloudcoder.properties** file by running the command **./configure.pl** in the top-level directory.  Here is an example run:
+This fetches all of the jarfiles CloudCoder needs.
+
+**Step 4**. Import your local repository and the projects it contains into Eclipse.  (File &rarr; Import &rarr; Projects from Git &rarr; Local, select the repository directory, and import all projects from it).  Note that you will need to have the [Google Plugin for Eclipse](https://developers.google.com/eclipse/) installed.  Only GWT is required (you can leave out the Android and Google App Engine components.)
+
+**Step 5**. Your development computer should have MySQL server running.  The "root" account should have username "root".  (This matches the default development configuration settings.)  On Ubuntu, just install **mysql-server** and **mysql-client**.  On a Mac, you can use MAMP.  (We have not tried running CloudCoder on Windows.)
+
+**Step 6**. Create an initial **cloudcoder.properties** file by running the command **./configure.pl** in the top-level directory.  Here is an example run:
 
 ```text
 Welcome to the CloudCoder configuration script!
@@ -92,7 +100,7 @@ Write configuration file (cloudcoder.properties)?
 Writing properties...Done!
 ```
 
-**Step 6**. Create the webapp database by running the **CreateWebappDatabase** program as a Java application from the **CloudCoderModelObjectClassesPersistence** project.  You will enter some details about your CloudCoder account.  Example run:
+**Step 7**. Create the webapp database by running the **CreateWebappDatabase** program as a Java application from the **CloudCoderModelObjectClassesPersistence** project.  You will enter some details about your CloudCoder account.  Example run:
 
 ```text
 Please enter some information needed to configure the Cloudcoder
@@ -137,6 +145,6 @@ Creating test case for hello, world problem...
 Success!
 ```
 
-**Step 7**. Start CloudCoder webapp and builder.  Right-click on the **Builder2.java** in the **CloudCoderBuilder2** project (it's in the package that ends with **.server**) and choose Run As &rarr; Java Application; this is the component that builds and tests submissions.  Then, right click on **CloudCoder.gwt.xml** in the **org.cloudcoder.app** package in the **CloudCoder** project, then choose Run As &rarr; Web Application; this starts the web application in development mode.  You should see a URL in the **Development Mode** tab.
+**Step 8**. Start CloudCoder webapp and builder.  Right-click on the **Builder2.java** in the **CloudCoderBuilder2** project (it's in the package that ends with **.server**) and choose Run As &rarr; Java Application; this is the component that builds and tests submissions.  Then, right click on **CloudCoder.gwt.xml** in the **org.cloudcoder.app** package in the **CloudCoder** project, then choose Run As &rarr; Web Application; this starts the web application in development mode.  You should see a URL in the **Development Mode** tab.
 
-**Step 8**. Copy the development mode URL into your web browser.  You will probably need to install the GWT development mode plugin.  When you see the login screen, enter your CloudCoder username and password and you should be in business.
+**Step 9**. Copy the development mode URL into your web browser.  You will probably need to install the GWT development mode plugin.  When you see the login screen, enter your CloudCoder username and password and you should be in business.
