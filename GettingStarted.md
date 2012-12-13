@@ -2,7 +2,7 @@
 
 This page explains how to set up a development environment for hacking on CloudCoder.
 
-Despite the length of the instructions below, getting CloudCoder running on a development machine is pretty easy.  The only external requirements are Eclipse, the Google Eclipse plugin, and MySQL.
+Despite the length of the instructions below, getting CloudCoder running on a development machine is pretty easy.  The only external requirements (that aren't automatically downloaded) are Eclipse, the Google Eclipse plugin, and MySQL.
 
 **Step 1**. Visit the [project page](https://github.com/cloudcoderdotorg/CloudCoder) and fork the repository.
 
