@@ -1,4 +1,4 @@
-[Prev](builder.html) | [Next](update.html)
+[Prev](builder) | [Next](update)
 
 ### Configure new cloudcoder properties
 
