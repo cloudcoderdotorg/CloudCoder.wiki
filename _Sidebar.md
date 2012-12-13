@@ -1,6 +1,6 @@
 [Home](Home)
 
-[Screenshots (coming soon)](Screenshots)
+[Screenshots](Screenshots)
 
 [Quickstart](Quickstart)
 
@@ -8,5 +8,5 @@
 
 [Getstarted (coming soon)](Getstarted)
 
-For Demo server, Exercise Repository, Contributing: [cloudcoder.org](http://cloudcoder.org)
+For more info (demo server, exercise repository, contributing to cloudcoder, etc): [cloudcoder.org](http://cloudcoder.org)
 
