@@ -4,8 +4,8 @@ Pre-compiled Binary Downloads
 v0.1
 12-12-12 15:41
 
-Coming soon!
+Pre-release binaries.  These could change or be removed at any time
 
-<!-- > [cloudcoderApp-v0.1.jar](cloudcoderApp-v0.1.jar) -->
+> [cloudcoderApp-v0.0.1.jar](https://s3.amazonaws.com/cloudcoder-binaries/cloudcoderApp-v0.0.1.jar) 
 
-<!-- > [cloudcoderBuilder-v0.1.jar](cloudcoderBuilder-v0.1.jar) -->
+> [cloudcoderBuilder-v0.0.1.jar](https://s3.amazonaws.com/cloudcoder-binaries/cloudcoderBuilder-v0.0.1.jar) 
