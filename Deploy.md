@@ -28,7 +28,7 @@ To start the server, run this command from inside the `webapp` folder:
 
 This will create two files (instance-xxxx.fifo\| and instance.pid) and a log directory.
 
-![Tip](../img/ktip.png) For those who are curious:  instance.pid will contain a number that is the pid (Process
+![Tip](img/ktip.png) For those who are curious:  instance.pid will contain a number that is the pid (Process
 Identifier) of the CloudCoder webapp process, while instance-xxxx.fifo\|
 (xxxx will be replaced by the pid number) is a FIFO pipe that is used
 to shutdown the process.  You should **never** delete these files

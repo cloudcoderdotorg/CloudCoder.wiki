@@ -1,3 +1,20 @@
-## How to Run CloudCoder with pre-compiled Binaries
+**Note**: the documentation is a work in progress.
 
-## [Binaries and instructions are at http://cloudcoder.org/quickstart.html](http://cloudcoder.org/quickstart.html)
+1. [Configure MySQL](Mysql)
+2. [Download and Configure the pre-compiled binaries](Configure)
+3. [Deploy CloudCoder Webapp](Deploy)
+4. [Deploy CloudCoder Builder](Builder)
+
+### Other helpful documents
+* [Commands to manage your CloudCoder installation](Commands)
+* [How to update CloudCoder with a new binary release](Update)
+* [cloudcoder.properties features explained](quickstart/cloudcoder.properties)
+
+### Notes
+This Quickstart guide helps you configure and deploy CloudCoder as quickly as possible.  However:
+
+* Running CloudCoder directly (i.e. without configuring an apache reverse-proxy as detailed in the full [Getting Started](getstarted)) will not use SSL to connect to the server.
+* Running the webapp and builder on the same machine may not scale up.
+
+
+

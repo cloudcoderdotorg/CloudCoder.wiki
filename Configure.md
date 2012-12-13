@@ -1,8 +1,8 @@
-[Prev](mysql.html) | [Next](deploy.html)
+[Prev](Mysql) | [Next](Deploy)
 
 ## Download the binaries
 
-Download the [pre-compiled webapp and builder binaries](../downloads/downloads.html)
+Download the [pre-compiled webapp and builder binaries](Downloads)
 
 Then download the template [cloudcoder.properties](cloudcoder.properties) file
 
@@ -34,9 +34,9 @@ And follow the instructions.  This will copy the configuration properties from y
 
 Here is a [sample transcript of configuring the binaries](configure-transcript.txt).
 
-![Tip](../img/ktip.png)  You should reply _yes_ when asked if you want to create a new keystore.  The keystore contains keys that are used for secure communication between the builder and the webapp.
+![Tip](img/ktip.png)  You should reply _yes_ when asked if you want to create a new keystore.  The keystore contains keys that are used for secure communication between the builder and the webapp.
 
-![Tip](../img/ktip.png) You run the configure command using cloudcoderApp.jar, but this command configures both cloudcoderApp.jar and cloudcoderBuilder.jar.  This may not be intuitive.
+![Tip](img/ktip.png) You run the configure command using cloudcoderApp.jar, but this command configures both cloudcoderApp.jar and cloudcoderBuilder.jar.  This may not be intuitive.
 
 ### Create the cloudcoder database tables (requires a running MySQL server)
 
@@ -48,7 +48,7 @@ Here is a [sample transcript of creating the database](createdb-transcript.txt).
 
 This command creates the cloudcoder database tables, as well as your initial cloudcoder user account.  Note that the database should not already exist, but the mysql account should have sufficient permissions to create it.  You will be prompted for the cloudcoder username and password you would like to use; you will use this username/password to log into the cloudcoder server and it does not need to match the mysql username or any other username.  
 
-![Tip](../img/ktip.png) Be sure to use the default value for the exercise repository (`https://cloudcoder.org/repo`) or you will not be able to download or upload shared exercises.  This value is stored in the database, not in the cloudcoder.properties file.
+![Tip](img/ktip.png) Be sure to use the default value for the exercise repository (`https://cloudcoder.org/repo`) or you will not be able to download or upload shared exercises.  This value is stored in the database, not in the cloudcoder.properties file.
 
 ### List your configuration properties
 

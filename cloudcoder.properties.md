@@ -11,7 +11,7 @@ The MySQL username and password, and the name of the database that [you configur
 
 The hostname and the port number string of your MySQL installation.  The default settings should be OK if you installed MySQL on a Linux machine.  If you are using XAMP or MAMP, the port will probably be :8889.
 
-![Tip](../img/ktip.png) The : in front of the port number is not a typo and is required!
+![Tip](img/ktip.png) The : in front of the port number is not a typo and is required!
 
 ### Login settings
 
@@ -73,4 +73,4 @@ Only allow connections from localhost.  Should be false unless you have configur
 
 Points to the location of the GWT libraries.  The easiest way we have found to to configure this is to point to the gwt plugin inside Eclipse.
 
-![Tip](../img/ktip.png) Only necessary to build CloudCoder from source.  **Not** required to configure and deploy pre-compiled binaries!
+![Tip](img/ktip.png) Only necessary to build CloudCoder from source.  **Not** required to configure and deploy pre-compiled binaries!
