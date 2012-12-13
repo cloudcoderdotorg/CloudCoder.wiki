@@ -49,7 +49,7 @@ the process using the pid found in instance.pid.
 
 ### Check that the CloudCoder webapp works
 
-Navigate to [http://localhost:8081](http://localhost:8081) (be sure to replace 8081 with the value of _cloudcoder.webserver.port_ from your cloudcoder.properties file).
+Navigate to [http://localhost:8081](http://localhost:8081) (be sure to replace 8081 with the value of `cloudcoder.webserver.port` from your cloudcoder.properties file).
 
 Log in with the username and password you set in the previous step while creating the database.
 

@@ -17,11 +17,11 @@ to them, like cloudcoderApp-v0.1.jar):
 
 ## Create your directory structure
 
-Create a _cloudcoder_ directory, and _cloudcoder/webapp_ and _cloudcoder/builder1_ inside of it.
+Create a `cloudcoder` directory, and `cloudcoder/webapp` and `cloudcoder/builder1` inside of it.
 
 ## Configure the CloudCoder binaries
 
-Put all 3 files you just downloaded into the _cloudcoder_ directory
+Put all 3 files you just downloaded into the `cloudcoder` directory
 that you just created.
 
 Enter your configuration settings into cloudcoder.properties.  Here is [much more information about the cloudcoder.properties file](cloudcoder.properties-explained) to help you do so.  The main things are to make sure that you set your database configuration information correctly.
