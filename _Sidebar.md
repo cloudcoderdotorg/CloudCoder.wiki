@@ -1,8 +1,8 @@
-[Quick install](Quickstart)
+[Quick install](/cloudcoderdotorg/CloudCoder/wiki/Quickstart)
 
 [[Downloads]]
 
-[Full install](Fullinstall)
+[Full install](/cloudcoderdotorg/CloudCoder/wiki/Fullinstall)
 
 [[Screenshots]]
 
