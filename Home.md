@@ -10,4 +10,4 @@ Welcome to the CloudCoder wiki!
 
 [[Hacking]] - information for people interested in hacking on CloudCoder
 
-[Full Install](Fullinstall) - Full CloudCoder installation instructions
+[[FullInstall]] - Full CloudCoder installation instructions
