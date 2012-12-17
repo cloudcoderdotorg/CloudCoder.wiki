@@ -1,7 +1,5 @@
 Welcome to the CloudCoder wiki!
 
-# Pages of interest
-
 [[Quickstart]] - How to run CloudCoder using pre-compiled binaries
 
 [[Screenshots]] - Screenshots of CloudCoder in action
