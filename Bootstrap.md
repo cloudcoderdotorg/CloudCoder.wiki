@@ -186,3 +186,18 @@ ls
 The last command (`ls`) should show a directory listing which includes
 files called `instance.pid` and `instance-NNNN.fifo`, where NNNN is a
 process id.  If you see these files, then the builder should be running.
+
+You can use multiple builder servers, so you can repeat this procedure
+on other machines if you choose to.
+
+# Testing your installation
+
+To test your new installation, log into the web app, choose the "CloudCoder demo course",
+choose the "hello" problem, and click "Load Problem".  Add the code
+
+```c
+printf("Hello, world\n");
+```
+
+to the code you see and click "Submit!".  If you see the message
+"You rock" and a green bar, then everything is working.  Congratulations.
