@@ -157,3 +157,24 @@ In the `scp` command,
 * `account` is the account from which you ran `bootstrap.pl` (e.g.,
   **ubuntu** for Ubuntu Server on Amazon EC2)
 * `servername` is the hostname of the webapp server
+
+Next, start a shell running as the `builder` user:
+
+```bash
+sudo -u builder bash
+```
+
+Now you're ready to install and start the builder jar file:
+
+```bash
+cd /home/builder
+mkdir -p builder
+mv cloudcoderBuilder-*.jar builder
+cd builder
+java -jar cloudcoderBuilder-*.jar start
+ls
+```
+
+The last command (`ls`) should show a directory listing which includes
+files called `instance.pid` and `instance-NNNN.fifo`, where NNNN is a
+process id.  If you see these files, then the builder should be running.
