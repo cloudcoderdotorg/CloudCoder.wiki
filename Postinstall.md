@@ -74,7 +74,7 @@ on the webapp server as the superuser.  For example, run the command
 sudo vi /etc/apache2/sites-available/cloudcoder-ssl
 ```
 
-You can use another editor, such as `nano`, if you prefer.
+You can use an editor other than `vi`, such as `nano`, if you prefer.
 
 Edit or add the entries for the **SSLCertificateKeyFile**, **SSLCertificateFile**,
 and (maybe) **SSLCertificateChainFile**.  The **SSLCertificateKeyFile** should
