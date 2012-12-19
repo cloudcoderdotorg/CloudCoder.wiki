@@ -119,3 +119,9 @@ is in the /home/cloud/webapp directory: you will need to copy
 it to the server(s) which will be responsible for building
 and testing submissions.
 ```
+
+You should be able to open the URL in your web browser and log in
+using the username and password you chose earlier.  Note that
+you will receive a security warning because the server will be
+using a self-signed certificate.  You can install a real (trusted)
+certificate later.
