@@ -1,10 +1,7 @@
-[Quick install](/cloudcoderdotorg/CloudCoder/wiki/Quickstart)
+[Install](/cloudcoderdotorg/CloudCoder/wiki/Install)
 
 [[Downloads]]
-
-[Full install](/cloudcoderdotorg/CloudCoder/wiki/Fullinstall)
 
 [[Screenshots]]
 
 For more info (demo server, exercise repository, contributing to cloudcoder, etc): [cloudcoder.org](http://cloudcoder.org)
-
