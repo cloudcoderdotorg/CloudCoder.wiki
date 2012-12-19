@@ -41,8 +41,8 @@ chmod a+x bootstrap.pl
 ./bootstrap.pl
 ```
 
-You will be prompted for some configuration information.  Here is a
-transcript of entering this information:
+You will be prompted for some configuration information.  Here is an
+example transcript:
 
 ```text
 Welcome to the CloudCoder bootstrap script.
