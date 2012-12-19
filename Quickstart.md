@@ -87,3 +87,12 @@ What password do you want for the MySQL cloudcoder user?
 What is the hostname of this server?
 ==> ec2-107-22-92-250.compute-1.amazonaws.com
 ```
+
+The personal information is for your user account.  The MySQL passwords
+are used for access to the MySQL database CloudCoder will use to
+store exercises and student work.
+
+In the example above, the hostname I entered identifies an Amazon
+EC2 server I used to install CloudCoder: you should enter the hostname
+of your webapp server.  If you have a DNS name for your server
+(something like **cloudcoder.yourschool.edu**), use that instead.
