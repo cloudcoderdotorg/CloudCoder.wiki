@@ -154,3 +154,6 @@ In the `scp` command,
 
 * `keyfile` is the file containing the private ssh key for the account from
   which you ran the `bootstrap.pl` script
+* `account` is the account from which you ran `bootstrap.pl` (e.g.,
+  **ubuntu** for Ubuntu Server on Amazon EC2)
+* `servername` is the hostname of the webapp server
