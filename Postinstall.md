@@ -1,7 +1,7 @@
 This page describes some things you can configure once you
 have completed the [[Bootstrap]] process.
 
-# Configuring port access
+# Configuring port access (required)
 
 You will need to make sure that the webapp server's TCP port 47374
 is open to outside connections.  The builder(s) will use this
@@ -14,7 +14,7 @@ ask them to make sure that TCP port 47374 is open.  If you are using
 EC2, configure the security group to allow incoming connections
 on TCP port 47374.
 
-# Setting up DNS
+# Setting up DNS (optional)
 
 If you are running the webapp using a cloud hosting service
 such as EC2, then in the bootstrap process you might have used
@@ -37,7 +37,7 @@ a couple ways that you can do this.
    a DNS name as an alias for another DNS name (such as the one
    provided by your hosting service.)
 
-# Setting up SSL
+# Using a "real" SSL certificate (optional)
 
 The [[Bootstrap]] process creates a self-signed (untrusted)
 SSL certificate, meaning that web browsers will issue a security
