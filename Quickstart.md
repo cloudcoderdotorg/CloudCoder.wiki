@@ -69,7 +69,7 @@ First, please enter some configuration information...
 What username do you want for your CloudCoder account?
 ==> dhovemey
 What password do you want for your CloudCoder account?
-==> muffin
+==> hax0r4lif3
 What is your first name?
 ==> David
 What is your last name?
@@ -96,3 +96,26 @@ In the example above, the hostname I entered identifies an Amazon
 EC2 server I used to install CloudCoder: you should enter the hostname
 of your webapp server.  If you have a DNS name for your server
 (something like **cloudcoder.yourschool.edu**), use that instead.
+
+After entering this information, the script will install and configure
+CloudCoder and the other software it requires.  If everything is successful,
+you should see a message similar to the following:
+
+```text
+########################################################################
+ >>> CloudCoder installation successful! <<<
+########################################################################
+
+It looks like CloudCoder was installed successfully.
+
+You should be able to test your new installation by opening the
+following web page:
+
+  https://ec2-107-22-92-250.compute-1.amazonaws.com/cloudcoder
+
+Note that no builders are running, so you won't be able to
+test submissions yet.  The builder jar file (cloudcoderBuilder-0.0.0.jar)
+is in the /home/cloud/webapp directory: you will need to copy
+it to the server(s) which will be responsible for building
+and testing submissions.
+```
