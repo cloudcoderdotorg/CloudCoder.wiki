@@ -16,7 +16,7 @@ Despite the length of the instructions below, getting CloudCoder running on a de
 
 This fetches all of the jarfiles CloudCoder needs.
 
-**Step 4**. Import your local repository and the projects it contains into Eclipse.  (File &rarr; Import &rarr; Projects from Git &rarr; Local, select the repository directory, and import all projects from it).  Note that you will need to have the [Google Plugin for Eclipse](https://developers.google.com/eclipse/) installed.  Only GWT is required (you can leave out the Android and Google App Engine components.)
+**Step 4**. Import your local repository and the projects it contains into Eclipse.  (File &rarr; Git &rarr; Import &rarr; Projects from Git &rarr; Local, select the repository directory, and import all projects from it).  Note that you will need to have the [Google Plugin for Eclipse](https://developers.google.com/eclipse/) installed.  Only GWT is required (you can leave out the Android and Google App Engine components.)
 
 **Step 5**. Your development computer should have MySQL server running.  The "root" account should have username "root".  (This matches the default development configuration settings.)  On Ubuntu, just install **mysql-server** and **mysql-client**.  On a Mac, you can use MAMP.  (We have not tried running CloudCoder on Windows.)
 
