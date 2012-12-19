@@ -130,7 +130,7 @@ certificate later.
 
 The `bootstrap.pl` script will leave the configured builder jar file
 in the home directory of the account from which you ran the script.
-However, you will need to install this jar file on the builder server(s).
+However, you will need to install this jar file on the build server(s).
 
 Here is how to install the jar file on a build server:
 
