@@ -86,6 +86,9 @@ What password do you want for the MySQL cloudcoder user?
 ==> wurbl3
 What is the hostname of this server?
 ==> ec2-107-22-92-250.compute-1.amazonaws.com
+
+Are you ready to start the installation? (yes/no)
+==>
 ```
 
 The personal information is for your user account.  The MySQL passwords
