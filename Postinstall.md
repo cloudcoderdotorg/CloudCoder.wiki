@@ -79,6 +79,6 @@ You can use another editor, such as `nano`, if you prefer.
 Edit or add the entries for the **SSLCertificateKeyFile**, **SSLCertificateFile**,
 and (maybe) **SSLCertificateChainFile**.  The **SSLCertificateKeyFile** should
 refer to the server private key from which you generated the CSR: make sure
-that this is a file readable only by the **root** user.  The SSLCertificateFile**
+that this is a file readable only by the **root** user.  The **SSLCertificateFile**
 and **SSLCertificateChainFile** entries should refer to the certificate files
 you received from your certificate authority.
