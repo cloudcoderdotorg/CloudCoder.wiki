@@ -71,7 +71,7 @@ You will need to edit the file `/etc/apache2/sites-available/cloudcoder-ssl`
 on the webapp server as the superuser.  For example, run the command
 
 ```bash
-sudo vi /etc/apache2/sites-available/cloudcoder-ssl`
+sudo vi /etc/apache2/sites-available/cloudcoder-ssl
 ```
 
 You can use another editor, such as `nano`, if you prefer.
@@ -82,6 +82,15 @@ refer to the server private key from which you generated the CSR: make sure
 that this is a file readable only by the **root** user.  The **SSLCertificateFile**
 and **SSLCertificateChainFile** entries should refer to the certificate files
 you received from your certificate authority.
+
+If necessary, you should also update the **ServerName** entry so
+that it specifies the precise DNS name that you will use. For example,
+if your server will have the DNS name **cloudcoder.yourschool.edu**,
+then the entry should be
+
+```text
+ServerName cloudcoder.yourschool.edu:443
+```
 
 Once you have edited `cloudcoder-ssl`, you should restart Apache with
 the command
