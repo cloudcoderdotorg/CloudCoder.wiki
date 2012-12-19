@@ -137,6 +137,12 @@ Here is how to install the jar file on a build server:
 First log into the build server.  Make sure you log into an account
 that has permission to run `sudo`.
 
+Then, install software needed by the builder:
+
+```bash
+sudo apt-get install openjdk-6-jdk gcc g++
+```
+
 Next, create a `builder` user account:
 
 ```bash
