@@ -13,9 +13,9 @@ You can make CloudCoder available under a more meaningful hostname
 by setting up a DNS record for the webapp server.  There are
 a couple ways that you can do this.
 
-#. You can ask your IT department to add a DNS entry.
+1. You can ask your IT department to add a DNS entry.
    You will just need to give them the IP address of your webapp server.
-#. You can purchase a domain name, and configure the DNS entry
+2. You can purchase a domain name, and configure the DNS entry
    yourself.  Generally, the domain name registrars have a web
    interface that makes it fairly easy to add DNS entries once you
    have purchased a domain.  Either a `CNAME` or `A` record will
