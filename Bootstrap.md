@@ -29,7 +29,7 @@ a multi-core CPU is desirable.
 # Installing the webapp
 
 Use ssh to log into the server on which you will run the webapp.
-Log into an account that has permission to use **sudo** to run
+Log into an account that has permission to use `sudo` to run
 commands as the superuser: for example, on Amazon EC2, this is the
 **ubuntu** account.
 
@@ -114,8 +114,8 @@ following web page:
   https://ec2-107-22-92-250.compute-1.amazonaws.com/cloudcoder
 
 Note that no builders are running, so you won't be able to
-test submissions yet.  The builder jar file (cloudcoderBuilder-0.0.0.jar)
-is in the /home/cloud/webapp directory: you will need to copy
+test submissions yet.  The builder jar file (**cloudcoderBuilder-0.0.0.jar**)
+is in the **/home/cloud/webapp** directory: you will need to copy
 it to the server(s) which will be responsible for building
 and testing submissions.
 ```
@@ -128,4 +128,17 @@ certificate later.
 
 # Installing the builder
 
-TODO
+The `bootstrap.pl` script will leave the configured builder jar file
+in the home directory of the account from which you ran the script.
+However, you will need to install this jar file on the builder server(s).
+
+Here is how to install the jar file on a build server:
+
+First log into the build server.  Make sure you log into an account
+that has permission to run `sudo`.
+
+Next, create a `builder` user account:
+
+```bash
+sudo adduser --disabled-password --home /home/builder --gecos '' builder
+```
