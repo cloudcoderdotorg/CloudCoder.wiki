@@ -1,11 +1,12 @@
 Welcome to the CloudCoder wiki!
 
-[[Quickstart]] - How to run CloudCoder using pre-compiled binaries
+[[Install]] - How to install and configure CloudCoder
+
+[[Using]] - Documentation on using CloudCoder (creating courses,
+writing exercises, sharing and importing exercises, etc.)
 
 [[Screenshots]] - Screenshots of CloudCoder in action
 
 [[Downloads]] - Downloads of pre-compiled CloudCoder binaries
 
 [[Hacking]] - information for people interested in hacking on CloudCoder
-
-[[FullInstall]] - Full CloudCoder installation instructions
