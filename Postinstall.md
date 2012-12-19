@@ -1,6 +1,19 @@
 This page describes some things you can configure once you
 have completed the [[Bootstrap]] process.
 
+# Configuring port access
+
+You will need to make sure that the webapp server's TCP port 47374
+is open to outside connections.  The builder(s) will use this
+port to download student submissions and report test results
+back to the webapp.
+
+How you will configure this depends on how you are hosting the
+webapp server.  If your IT department has set it up for you,
+ask them to make sure that TCP port 47374 is open.  If you are using
+EC2, configure the security group to allow incoming connections
+on TCP port 47374.
+
 # Setting up DNS
 
 If you are running the webapp using a cloud hosting service
