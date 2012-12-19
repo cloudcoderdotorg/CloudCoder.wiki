@@ -1,7 +1,7 @@
 CloudCoder is a web-based programming exercise system.  It allows
 instructors in computer programming courses to assign short exercises
 to students to help them learn and practice concepts and
-techniques.  It supports exercises in C, Java, Python, and Ruby.
+techniques.  It supports exercises in C/C++, Java, Python, and Ruby.
 We plan to add support for other programming languages in the future.
 
 CloudCoder is open source software (licensed under the
