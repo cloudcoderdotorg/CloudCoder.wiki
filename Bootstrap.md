@@ -159,7 +159,9 @@ sudo chown builder /home/builder/cloudcoderBuilder-*.jar
 In the `scp` command,
 
 * `keyfile` is the file containing the private ssh key for the account from
-  which you ran the `bootstrap.pl` script
+  which you ran the `bootstrap.pl` script; you will probably need to copy
+  it into the home directory of the account you are using on the
+  builder server
 * `account` is the account from which you ran `bootstrap.pl` (e.g.,
   **ubuntu** for Ubuntu Server on Amazon EC2)
 * `servername` is the hostname of the webapp server
