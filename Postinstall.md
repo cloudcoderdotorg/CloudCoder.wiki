@@ -82,3 +82,10 @@ refer to the server private key from which you generated the CSR: make sure
 that this is a file readable only by the **root** user.  The **SSLCertificateFile**
 and **SSLCertificateChainFile** entries should refer to the certificate files
 you received from your certificate authority.
+
+Once you have edited `cloudcoder-ssl`, you should restart Apache with
+the command
+
+```bash
+sudo service apache2 restart
+```
