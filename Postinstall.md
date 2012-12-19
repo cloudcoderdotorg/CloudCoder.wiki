@@ -45,10 +45,40 @@ warning when connecting to the webapp.  Self-signed certificates
 are not insecure as such - data transferred between CloudCoder
 and the user's web browser will still be encrypted - but the security
 warning is annoying.  You can fix this by installing a "real"
-SSL certificate.
+SSL certificate.  Note that this will require you to have
+a DNS name for the server, since SSL certificates are tied
+to domain names.
 
 The most complicated part of installing the SSL certificate is
 obtaining the SSL certificate: this involves purchasing the certificate
 from a trusted authority, which in turn requires you to prove that
 you are the legitimate owner of the domain name for which the
-certificate is issued.
+certificate is issued.  Generally, the process will involve
+
+1. creating a private key
+2. creating a CSR (certificate signing request) based on the private key
+3. verifying ownership of the domain
+4. receiving the certificate, and 
+5. installing the certificate
+
+The certificate authority will have instructions on how to do steps
+1-4.  (Your IT department may be able to take care of this for you.)
+**Important**: when consulting the instructions from your certificate
+authority, follow the instructions for **Apache2**.
+
+Step 5 is fairly straightforward once you have the certificate.
+You will need to edit the file `/etc/apache2/sites-available/cloudcoder-ssl`
+on the webapp server as the superuser.  For example, run the command
+
+```bash
+sudo vi /etc/apache2/sites-available/cloudcoder-ssl`
+```
+
+You can use another editor, such as `nano`, if you prefer.
+
+Edit or add the entries for the **SSLCertificateKeyFile**, **SSLCertificateFile**,
+and (maybe) **SSLCertificateChainFile**.  The **SSLCertificateKeyFile** should
+refer to the server private key from which you generated the CSR: make sure
+that this is a file readable only by the **root** user.  The SSLCertificateFile**
+and **SSLCertificateChainFile** entries should refer to the certificate files
+you received from your certificate authority.
