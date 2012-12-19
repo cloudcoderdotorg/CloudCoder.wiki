@@ -30,7 +30,7 @@ a multi-core CPU is desirable.
 
 Use ssh to log into the server on which you will run the webapp.
 Log into an account that has permission to use `sudo` to run
-commands as the superuser: for example, on Amazon EC2, this is the
+commands as the superuser: for example, on Amazon EC2 Ubuntu Server, this is the
 **ubuntu** account.
 
 Once you have logged in, run the following commands:
