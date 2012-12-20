@@ -1,6 +1,15 @@
 Pre-compiled Binary Downloads
 =====================
 
+v0.0.2<br/>
+2012-12-19 19:39<br/>
+
+> [cloudcoderApp-v0.0.2.jar](https://s3.amazonaws.com/cloudcoder-binaries/cloudcoderApp-v0.0.2.jar)
+
+> [cloudcoderApp-v0.0.2.jar](https://s3.amazonaws.com/cloudcoder-binaries/cloudcoderApp-v0.0.2.jar)
+
+=====================
+
 v0.0.1<br/>
 12-12-12 15:41<br/>
 Pre-release binaries.  These could change or be removed at any time
