@@ -143,6 +143,7 @@ that has permission to run `sudo`.
 Then, install software needed by the builder:
 
 ```bash
+sudo apt-get update
 sudo apt-get install openjdk-6-jdk gcc g++
 ```
 
