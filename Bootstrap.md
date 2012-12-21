@@ -146,10 +146,19 @@ This section is a bit complicated because there are *three* computers involved:
    of the server you'll run the builder on.
 
 These instructions assume that you have a keyfile that allows you to log into
-an account on both `webappserver` and `buildserver` that has permission to run
-the `sudo` command.  We'll refer to this as `keyfile`.
+accounts on both `webappserver` and `buildserver` that have permission to run
+the `sudo` command.  We'll refer to this as `keyfile`.  The accounts on each server
+we'll refer to as `waccount` and `baccount` ("webapp" and "builder" accounts).
+These might be the same (for example, **ubuntu** if you're using Amazon EC2).
 
-First log into the build server.  Make sure you log into an account
+First, use `localmachine` to copy the configured builder jar file from `webappserver` to `buildserver`:
+
+```bash
+scp -i keyfile waccount@webappserver:'cloudcoderBuilder-*.jar' .
+scp -i keyfile cloudcoderBuilder-*.jar baccount@buildserver:
+```
+
+Next, log into the build server.  Make sure you log into an account
 that has permission to run `sudo`.
 
 Then, install software needed by the builder:
@@ -168,19 +177,9 @@ sudo adduser --disabled-password --home /home/builder --gecos '' builder
 Copy the builder jarfile to the home directory of the `builder` account:
 
 ```bash
-sudo scp -i keyfile account@servername:'cloudcoderBuilder-*.jar' /home/builder
+sudo cp cloudcoderBuilder-*.jar /home/builder
 sudo chown builder /home/builder/cloudcoderBuilder-*.jar
 ```
-
-In the `scp` command,
-
-* `keyfile` is the file containing the private ssh key for the account from
-  which you ran the `bootstrap.pl` script; you will probably need to copy
-  it into the home directory of the account you are using on the
-  builder server
-* `account` is the account from which you ran `bootstrap.pl` (e.g.,
-  **ubuntu** for Ubuntu Server on Amazon EC2)
-* `servername` is the hostname of the webapp server
 
 Next, start a shell running as the `builder` user:
 
