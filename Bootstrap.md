@@ -19,7 +19,7 @@ well, too.  Make sure you choose Ubuntu Linux as the OS.
 (Ubuntu Server 12.04.1 LTS works well; earlier versions should
 also be fine.)
 
-The *builder* is a server that builds an tests student submissions.
+The *builder* is a server that builds and tests student submissions.
 It does *not* need to be accessible via the internet, so if you have
 a spare PC that you can install Linux on, that can be your builder.  The builder
 (or builders - you can have more than one) should have sufficient
