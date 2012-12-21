@@ -205,6 +205,9 @@ The last command (`ls`) should show a directory listing which includes
 files called `instance.pid` and `instance-NNNN.fifo`, where NNNN is a
 process id.  If you see these files, then the builder should be running.
 
+**Important**: TCP port 47374 on `webappserver` must be open to accept
+incoming connections: see [[PostInstall]].
+
 You can use multiple builder servers, so you can repeat this procedure
 on other machines if you choose to.
 
