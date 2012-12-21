@@ -42,7 +42,7 @@ a couple ways that you can do this.
 The [[Bootstrap]] process creates a self-signed (untrusted)
 SSL certificate, meaning that web browsers will issue a security
 warning when connecting to the webapp.  Self-signed certificates
-are not insecure as such - data transferred between CloudCoder
+are not insecure per se - data transferred between CloudCoder
 and the user's web browser will still be encrypted - but the security
 warning is annoying.  You can fix this by installing a "real"
 SSL certificate.  Note that this will require you to have
