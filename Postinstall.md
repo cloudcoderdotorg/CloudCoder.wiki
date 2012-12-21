@@ -32,8 +32,8 @@ a couple ways that you can do this.
    yourself.  Generally, the domain name registrars have a web
    interface that makes it fairly easy to add DNS entries once you
    have purchased a domain.  Either a `CNAME` or `A` record will
-   work.  Use a `CNAME` record to associate a DNS name with your
-   webapp server's IP address, or an `A` record to define
+   work.  Use an `A` record to associate a DNS name with your
+   webapp server's IP address, or a `CNAME` record to define
    a DNS name as an alias for another DNS name (such as the one
    provided by your hosting service.)
 
