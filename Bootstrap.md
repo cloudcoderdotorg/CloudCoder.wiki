@@ -147,8 +147,10 @@ This section is a bit complicated because there are *three* computers involved:
 
 These instructions assume that you have a keyfile that allows you to log into
 accounts on both `webappserver` and `buildserver` that have permission to run
-the `sudo` command.  We'll refer to this as `keyfile`.  The accounts on each server
-we'll refer to as `waccount` and `baccount` ("webapp" and "builder" accounts).
+the `sudo` command.  We'll refer to this as `keyfile`.
+(If you're using Amazon EC2, it will probably have a `.pem` file extension.)
+We'll refer to the accounts on each server
+as `waccount` and `baccount` ("webapp" and "builder" accounts).
 These might be the same (for example, **ubuntu** if you're using Amazon EC2).
 
 First, use `localmachine` to copy the configured builder jar file from `webappserver` to `buildserver`:
