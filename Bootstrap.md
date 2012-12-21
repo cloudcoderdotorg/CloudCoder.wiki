@@ -144,7 +144,7 @@ This section is a bit complicated because there are *three* computers involved:
 Substitute the hostnames of the webapp and build servers for `webappserver`
 and `buildserver` as appropriate.
 
-These instructions assume that you have a keyfile that allows you to log into
+These instructions assume that you have an ssh keyfile that allows you to log into
 accounts on both `webappserver` and `buildserver` that have permission to run
 the `sudo` command.  We'll refer to this as `keyfile`.
 (If you're using Amazon EC2, it will probably have a `.pem` file extension.)
