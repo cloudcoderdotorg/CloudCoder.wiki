@@ -139,11 +139,11 @@ This section explains how to install the jar file on a build server.
 This section is a bit complicated because there are *three* computers involved:
 
 1. Your local machine (the one you are physically using), which we'll call `localmachine`.
-2. The webapp server, which we'll call `webappserver`.  Anywhere in the comands
-   below you see `webappserver`, substitute the hostname of the webapp server.
+2. The webapp server, which we'll call `webappserver`.
 3. The server you will run the builder on, which we'll call `buildserver`.
-   Anywhere in the commands below you see `buildserver`, substitute the hostname
-   of the server you'll run the builder on.
+
+Substitute the hostnames of the webapp and build servers for `webappserver`
+and `buildserver` as appropriate.
 
 These instructions assume that you have a keyfile that allows you to log into
 accounts on both `webappserver` and `buildserver` that have permission to run
