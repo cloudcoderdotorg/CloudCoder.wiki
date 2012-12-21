@@ -134,8 +134,20 @@ certificate later: see [[PostInstall]].
 The `bootstrap.pl` script will leave the configured builder jar file
 in the home directory of the account from which you ran the script.
 However, you will need to install this jar file on the build server(s).
+This section explains how to install the jar file on a build server.
 
-Here is how to install the jar file on a build server:
+This section is a bit complicated because there are *three* computers involved:
+
+1. Your local machine (the one you are physically using), which we'll call `localmachine`.
+2. The webapp server, which we'll call `webappserver`.  Anywhere in the comands
+   below you see `webappserver`, substitute the hostname of the webapp server.
+3. The server you will run the builder on, which we'll call `buildserver`.
+   Anywhere in the commands below you see `buildserver`, substitute the hostname
+   of the server you'll run the builder on.
+
+These instructions assume that you have a keyfile that allows you to log into
+an account on both `webappserver` and `buildserver` that has permission to run
+the `sudo` command.  We'll refer to this as `keyfile`.
 
 First log into the build server.  Make sure you log into an account
 that has permission to run `sudo`.
