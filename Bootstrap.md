@@ -161,10 +161,8 @@ scp -i keyfile waccount@webappserver:'cloudcoderBuilder-*.jar' .
 scp -i keyfile cloudcoderBuilder-*.jar baccount@buildserver:
 ```
 
-Next, log into the build server.  Make sure you log into an account
-that has permission to run `sudo`.
-
-Then, install software needed by the builder:
+Next, log into `baccount` on the build server.
+Install software needed by the builder:
 
 ```bash
 sudo apt-get update
