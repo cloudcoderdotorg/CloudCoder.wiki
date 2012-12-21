@@ -1,5 +1,5 @@
-*Note*: Documentation is a work in progress.  Please email
-dhovemey@ycp.edu if you would like help installing CloudCoder.
+*Note*: Please email dhovemey@ycp.edu if you have any questions
+about installing CloudCoder.
 
 This document describes how to "bootstrap" a new CloudCoder installation.
 The good news is that CloudCoder is fairly easy to install, as long as you are
