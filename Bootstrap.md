@@ -154,7 +154,8 @@ as `waccount` and `baccount` ("webapp" and "builder" accounts).
 These might be the same (for example, **ubuntu** if you're using Amazon EC2).
 `waccount` should be the account you used to run the `bootstrap.pl` script.
 
-First, use `localmachine` to copy the configured builder jar file from `webappserver` to `buildserver`:
+First, run the following commands on `localmachine` to copy the configured
+builder jar file from `webappserver` to `buildserver`:
 
 ```bash
 scp -i keyfile waccount@webappserver:'cloudcoderBuilder-*.jar' .
