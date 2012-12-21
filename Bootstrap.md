@@ -16,8 +16,7 @@ Cloud hosting services such as [Amazon EC2](http://aws.amazon.com/ec2/)
 are an excellent option.  (CloudCoder runs well on an EC2 micro instance.)
 Other cloud hosting services should work
 well, too.  Make sure you choose Ubuntu Linux as the OS.
-(Ubuntu Server 12.04.1 LTS works well; earlier versions should
-also be fine.)
+(Ubuntu Server 12.04.1 LTS works well.)
 
 The *builder* is a server that builds and tests student submissions.
 It does *not* need to be accessible via the internet, so if you have
