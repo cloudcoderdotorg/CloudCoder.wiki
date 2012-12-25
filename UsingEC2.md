@@ -69,12 +69,14 @@ just keep the default options and click **Continue**.
 On the **Add tags to your instance** page, just click **Continue**.
 
 One the **Create key pair** page, you can create a new key pair,
-or use an existing one.  You can choose the name **cloudcoder**
-as the name of the key pair.
+or use an existing one.  You can choose any name for the key pair:
+**cloudcoder** is not a bad choice.  The key pair file will
+be end in a `.pem` file extension; for example, **cloudcoder.pem**
+if you chose **cloudcoder** as the name of the key pair.
 **Important**: if you create a key pair, save the downloaded key pair
 file in a place where it will be safe, and where you will be able to access
-it in the future.  The key pair file is what will allow you to log into
-the instance.  Click **Continue** when you have selected a key pair.
+it in the future.  The key pair file is needed to log into the instance.
+Click **Continue** when you have selected a key pair.
 
 On the **Configure firewall** page, choose the **cloudcoder** security group that
 you created earlier:
@@ -87,7 +89,8 @@ On the **Review** page, review your choices.  If everything looks good,
 click **Launch**.  You can then click **Close** from the last dialog.
 You should now see a table which shows your new instance.  Check the
 checkbox next to the new instance: you should see some details in the
-panel below:
+panel below (note that it may take a minute or two for the instance to
+completely initialize):
 
 <img src="img/ec2LaunchInstance4.png" />
 
@@ -146,3 +149,20 @@ ubuntu@ip-10-195-205-250:~$
 ```
 
 You can now proceed to [[Bootstrap]] the CloudCoder webapp.
+
+## Stopping the instance
+
+*Stopping* an instance means to shut down temporarily.  Stopped instances
+do not incur the normal hourly charge, although you will still pay for
+the storage required for the instance's EBS (Elastic Block Store) volume.
+
+To stop an instance, check the instance's check box, click **Actions**,
+and then choose **Stop**.
+
+## Terminating an instance
+
+*Terminating* an instance means to destroy it completely.  Understand that
+if you do this, you will irrevocably lose all data stored in the instance's filesystem.
+
+To terminate an instance, check the instance's check box, click **Actions**,
+and then choose **Terminate**.
