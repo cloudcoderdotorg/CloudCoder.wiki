@@ -20,3 +20,5 @@ You will need to configure a security group so that these ports are open.
 Click on the **Security Groups** link in the EC2 console.  Click on the **Create
 Security Group** button.  Call it "cloudcoder".  Choose "No VPC".  The dialog
 should look something like this:
+
+<img style="margin-left: 40px;" src="img/ec2CreateSecurityGroup.png" />
