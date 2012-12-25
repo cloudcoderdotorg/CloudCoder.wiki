@@ -23,7 +23,7 @@ should look something like this:
 
 <img src="img/ec2CreateSecurityGroup.png" />
 
-Click **Yes, create**.  Click the **Inbound** tab.  The **Create a new rule**
+Click **Yes, create**.  Click the **Inbound** tab.  The **Create a new rule**G
 combo box allows you to choose inbound ports to open.  Choose each of the following
 and click **Add Rule** to add them:
 
@@ -54,3 +54,29 @@ The dialog should look like this:
 <img src="img/ec2LaunchInstance.png" />
 
 Click **Select** (next to Ubuntu Server 12.04.1 LTS) to continue.
+
+One the next wizard page, choose "T1 Micro" as the instance type.
+You can select an availability zone that is geographically close to you,
+or use the default:
+
+<img src="img/ec2LaunchInstance2.png" />
+
+Click **Continue**.
+
+On the **Advanced Instance Options** and **Storage Device Configuration** pages,
+just keep the default options and click **Continue**.
+
+On the "Add tags to your instance" page, just click **Continue**.
+
+One the **Create key pair** page, you can create a new key pair,
+or use an existing one.  You can choose the name **cloudcoder**
+as the name of the key pair.
+**Important**: if you create a key pair, save the downloaded key pair
+file in a place where it will be safe, and where you will be able to access
+it in the future.  The key pair file is what will allow you to log into
+the instance.  Click **Continue** when you have selected a key pair.
+
+On the **Configure firewall** page, choose the **cloudcoder** security group that
+you created earlier:
+
+<img src="img/ec2LaunchInstance3.png" />
