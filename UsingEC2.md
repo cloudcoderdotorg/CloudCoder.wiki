@@ -23,7 +23,7 @@ should look something like this:
 
 <img src="img/ec2CreateSecurityGroup.png" />
 
-Click **Yes, create**.  Click the **Inbound** tab.  The **Create a new rule**G
+Click **Yes, create**.  Click the **Inbound** tab.  The **Create a new rule**
 combo box allows you to choose inbound ports to open.  Choose each of the following
 and click **Add Rule** to add them:
 
