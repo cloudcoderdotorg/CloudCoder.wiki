@@ -14,7 +14,7 @@ The server you use to run the CloudCoder webapp needs to have the following port
 
 * 22 (SSH)
 * 443 (HTTPS)
-* 47374 (connections from CloudCoder builder servers)
+* 47374 (connections from CloudCoder build servers)
 
 You will need to configure a security group so that these ports are open.
 Click on the **Security Groups** link in the EC2 console.  Click on the **Create
