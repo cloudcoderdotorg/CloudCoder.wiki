@@ -42,3 +42,15 @@ of the tab should look like this:
 <img src="img/ec2CreateSecurityGroup3.png" />
 
 Now, click **Apply Rule Changes**.  (It is below the **Add Rule** button.)
+
+## Launch the instance
+
+Click on the **Instances** link.  Then, click **Launch Instance**.
+Choose **Classic Wizard** and click **Continue**.  This will bring you
+to a dialog in which you can choose which operating system to use.
+Choose **Ubuntu Server 12.04.1 LTS**.  Make sure **64 bit** is selected.
+The dialog should look like this:
+
+<img src="img/ec2LaunchInstance.png" />
+
+Click **Select** (next to Ubuntu Server 12.04.1 LTS) to continue.
