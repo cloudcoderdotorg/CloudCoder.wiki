@@ -21,4 +21,24 @@ Click on the **Security Groups** link in the EC2 console.  Click on the **Create
 Security Group** button.  Call it "cloudcoder".  Choose "No VPC".  The dialog
 should look something like this:
 
-<img style="margin-left: 40px;" src="img/ec2CreateSecurityGroup.png" />
+<img src="img/ec2CreateSecurityGroup.png" />
+
+Click **Yes, create**.  Click the **Inbound** tab.  The **Create a new rule**
+combo box allows you to choose inbound ports to open.  Choose each of the following
+and click **Add Rule** to add them:
+
+* SSH (22)
+* HTTP (443)
+
+Then, choose **Custom TCP rule**.  Enter **47374** in the **Port range** box,
+and leave the **Source** unchanged (**0.0.0.0/0**).  The tab should look something
+like this:
+
+<img src="img/ec2CreateSecurityGroup2.png" />
+
+Click **Add Rule**.  At this point, the rule list on the right-hand side
+of the tab should look like this:
+
+<img src="img/ec2CreateSecurityGroup3.png" />
+
+Now, click **Apply Rule Changes**.  (It is below the **Add Rule** button.)
