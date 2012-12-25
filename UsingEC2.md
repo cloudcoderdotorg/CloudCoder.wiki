@@ -66,7 +66,7 @@ Click **Continue**.
 On the **Advanced Instance Options** and **Storage Device Configuration** pages,
 just keep the default options and click **Continue**.
 
-On the "Add tags to your instance" page, just click **Continue**.
+On the **Add tags to your instance** page, just click **Continue**.
 
 One the **Create key pair** page, you can create a new key pair,
 or use an existing one.  You can choose the name **cloudcoder**
@@ -80,3 +80,69 @@ On the **Configure firewall** page, choose the **cloudcoder** security group tha
 you created earlier:
 
 <img src="img/ec2LaunchInstance3.png" />
+
+Click **Continue**.
+
+On the **Review** page, review your choices.  If everything looks good,
+click **Launch**.  You can then click **Close** from the last dialog.
+You should now see a table which shows your new instance.  Check the
+checkbox next to the new instance: you should see some details in the
+panel below:
+
+<img src="img/ec2LaunchInstance4.png" />
+
+Note that in the screenshot above, the second instance is the newly-created one.
+One important piece of information you can see is the hostname, which
+in the example above is **ec2-54-234-67-82.compute-1.amazonaws.com**.
+
+## Logging in
+
+From a terminal window, run the following command:
+
+```bash
+ssh -i keyfile ubuntu@hostname
+```
+
+`keyfile` should be the file containing your key pair.  `hostname` should
+be the hostname listed in the details panel.  If all goes well, you should
+see something like the following:
+
+```text
+[dhovemey@nutt]$ ssh -i keys/cloudcoder.pem ubuntu@ec2-54-234-67-82.compute-1.amazonaws.com
+The authenticity of host 'ec2-54-234-67-82.compute-1.amazonaws.com (54.234.67.82)' can't be established.
+ECDSA key fingerprint is 46:7b:f9:f0:4c:15:9c:b0:98:5b:ca:af:80:81:da:e9.
+Are you sure you want to continue connecting (yes/no)? yes
+Warning: Permanently added 'ec2-54-234-67-82.compute-1.amazonaws.com,54.234.67.82' (ECDSA) to the list of known hosts.
+Welcome to Ubuntu 12.04.1 LTS (GNU/Linux 3.2.0-31-virtual x86_64)
+
+ * Documentation:  https://help.ubuntu.com/
+
+  System information as of Tue Dec 25 19:33:36 UTC 2012
+
+  System load:  0.08             Processes:           58
+  Usage of /:   9.6% of 7.87GB   Users logged in:     0
+  Memory usage: 6%               IP address for eth0: 10.195.205.250
+  Swap usage:   0%
+
+  Graph this data and manage this system at https://landscape.canonical.com/
+
+0 packages can be updated.
+0 updates are security updates.
+
+Get cloud support with Ubuntu Advantage Cloud Guest
+  http://www.ubuntu.com/business/services/cloud
+
+The programs included with the Ubuntu system are free software;
+the exact distribution terms for each program are described in the
+individual files in /usr/share/doc/*/copyright.
+
+Ubuntu comes with ABSOLUTELY NO WARRANTY, to the extent permitted by
+applicable law.
+
+To run a command as administrator (user "root"), use "sudo <command>".
+See "man sudo_root" for details.
+
+ubuntu@ip-10-195-205-250:~$ 
+```
+
+You can now proceed to [[Bootstrap]] the CloudCoder webapp.
