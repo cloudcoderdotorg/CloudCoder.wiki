@@ -31,7 +31,7 @@ and click **Add Rule** to add them:
 * HTTP (443)
 
 Then, choose **Custom TCP rule**.  Enter **47374** in the **Port range** box,
-and leave the **Source** unchanged (**0.0.0.0/0**).  The tab should look something
+and leave the **Source** unchanged ( **0.0.0.0/0** ).  The tab should look something
 like this:
 
 <img src="img/ec2CreateSecurityGroup2.png" />
