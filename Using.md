@@ -1,5 +1,7 @@
 This page links to the CloudCoder user documentation.
 
+[[AdminCommands]] - running "administrative commands" from the command line
+
 [[CreateCourse]] - how to create a course
 
 [[RegisterStudents]] - how to register students in a course
