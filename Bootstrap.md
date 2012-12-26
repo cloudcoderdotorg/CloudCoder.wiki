@@ -185,7 +185,7 @@ sudo chown builder /home/builder/cloudcoderBuilder-*.jar
 Next, start a shell running as the `builder` user:
 
 ```bash
-sudo -u builder bash
+sudo su builder
 ```
 
 Now you're ready to install and start the builder jar file:
