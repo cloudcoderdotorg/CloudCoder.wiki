@@ -139,7 +139,7 @@ This section explains how to install the jar file on a build server.
 This section is a bit complicated because there are *three* computers involved:
 
 1. Your local machine (the one you are physically using), which we'll call `localmachine`.
-   The instructions below assume that you have **ssh** and **scp** commands
+   The instructions below assume that you have `ssh` and `scp` commands
    that you can execute from a terminal window: any Linux or Mac computer should be
    fine, as well as any Windows computer with cygwin and the openssh package installed.
 2. The webapp server, which we'll call `webappserver`.
