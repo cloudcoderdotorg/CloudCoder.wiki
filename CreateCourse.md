@@ -1,28 +1,15 @@
-To create a course:
+Creating a course is currently an adminstrative command, so follow
+the directions in [[AdminCommands]] to log into the server,
+switch to the **cloud** account, and change directory to the
+directory containing the webapp jar file.
 
-Use ssh to log into the webapp server.  Either log into the **cloud** account
-directly, or log into an account that can execute the `sudo` command.
-
-If you didn't log into the **cloud** account directly, switch to the
-**cloud** account:
-
-```bash
-sudo su cloud
-```
-
-Once you are running as the **cloud** user, change directory to
-the directory containing the web application jar file: if you
-used the [[Bootstrap]] script, use the command:
+Use the webapp jar file to run the **createcourse** command:
 
 ```bash
-cd /home/cloud/webapp
+java -jar cloudcoderApp-vX.Y.Z.jar createcourse
 ```
 
-Now, use the webapp jar file to run the **createcourse** command:
-
-```bash
-java -jar cloudcoderApp.jar createcourse
-```
+Replace `X.Y.Z` with the version number of the CloudCoder release you're running.
 
 You will be prompted to enter information about the course you want to
 create.  Here is an example session:
