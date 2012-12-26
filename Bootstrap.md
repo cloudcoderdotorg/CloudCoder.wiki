@@ -206,7 +206,7 @@ process id.  If you see these files, then the builder should be running.
 **Important**: TCP port 47374 on `webappserver` must be open to accept
 incoming connections: see [[PostInstall]].
 
-You can use multiple builder servers, so you can repeat this procedure
+You can use multiple build servers, so you can repeat this procedure
 on other machines if you choose to.
 
 # Testing your installation
