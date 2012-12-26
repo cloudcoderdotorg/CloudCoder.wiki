@@ -38,8 +38,11 @@ cd /home/cloud/webapp
 Now you can use the webapp jar file to run the administrative command:
 
 ```bash
-java -jar cloudcoderApp.jar commandname
+java -jar cloudcoderApp-vX.Y.Z.jar commandname
 ```
+
+(`X.Y.Z` refers to the CloudCoder version number.  You can use the
+`ls` command to see which version jar file you have.)
 
 You will replace `commandname` with the name of the command you
 want to run.
