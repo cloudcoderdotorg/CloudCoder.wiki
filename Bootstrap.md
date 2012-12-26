@@ -14,6 +14,7 @@ This server should have 512M or more of RAM and 2G or more of
 disk space.  Ideally, it should be accessible via the public internet.
 Cloud hosting services such as [Amazon EC2](http://aws.amazon.com/ec2/)
 are an excellent option.  (CloudCoder runs well on an EC2 micro instance.)
+Our [[UsingEC2]] page describes how to provision an EC2 server.
 Other cloud hosting services should work
 well, too.  Make sure you choose Ubuntu Linux as the OS.
 (Ubuntu Server 12.04.1 LTS works well.)
