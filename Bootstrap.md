@@ -18,9 +18,10 @@ Other cloud hosting services should work
 well, too.  Make sure you choose Ubuntu Linux as the OS.
 (Ubuntu Server 12.04.1 LTS works well.)
 
-The *builder* is a server that builds and tests student submissions.
+The *build server* is a server that builds and tests student submissions.
 It does *not* need to be accessible via the internet, so if you have
-a spare PC that you can install Linux on, that can be your builder.  The builder
+a spare PC that you can install Linux on, and an ethernet jack that
+you can connect it to, that can be your build server.  The builder
 (or builders - you can have more than one) should have sufficient
 CPU power and RAM for compiling and testing student submissions:
 a multi-core CPU is desirable.
