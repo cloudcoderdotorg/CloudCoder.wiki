@@ -15,7 +15,7 @@ v0.0.2<br/>
 
 > [cloudcoderApp-v0.0.2.jar](https://s3.amazonaws.com/cloudcoder-binaries/cloudcoderApp-v0.0.2.jar)
 
-> [cloudcoderApp-v0.0.2.jar](https://s3.amazonaws.com/cloudcoder-binaries/cloudcoderApp-v0.0.2.jar)
+> [cloudcoderBuilder-v0.0.2.jar](https://s3.amazonaws.com/cloudcoder-binaries/cloudcoderBuilder-v0.0.2.jar)
 
 =====================
 
