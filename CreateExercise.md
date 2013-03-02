@@ -97,3 +97,20 @@ you might specify the test input as
     2, 3
 
 to pass the integer values 2 and 3.
+
+**Test output** - the expected output of the test case.  For **C_PROGRAM** and
+**JAVA_PROGRAM** exercises, this should be a regular expression that is matched
+against lines of output from the submission.  For example, if the expected line
+of program output is
+
+    Answer is: 42
+
+then your regular expression might be
+
+    ^.*Answer\s+is\s*:\s*42\s*$i
+
+There are a couple of things to be aware of when writing regular expressions:
+
+* The output of an input prompt may appear on the line containing the
+  program output you want to check, hence the ^.\* at the beginning of
+  the regular expression.
