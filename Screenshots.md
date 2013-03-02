@@ -10,4 +10,4 @@ Working on a C exercise:
 
 Editing a C exercise:
 
-![Editing a C exercise](img/screenshot-editexercise.png)
+![Editing a C exercise](img/screenshot-editproblem.png)
