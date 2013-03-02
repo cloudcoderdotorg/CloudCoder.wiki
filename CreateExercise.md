@@ -30,3 +30,15 @@ test cases will be judged:
 * **RUBY_METHOD** - Write or complete a Ruby method. Test cases are judged
   by passing values to the function and comparing the function's return value
   against an expected value using the **==** operator.
+
+**Problem name** - the (brief) name of the exercise.  *Important*: for the
+problem types in which the student writes a method or function (**JAVA_METHOD**,
+**PYTHON_FUNCTION**, **C_FUNCTION**, and **RUBY_FUNCTION**) the problem name
+*must* be the name of the method/function.  For the other problem types,
+it is free form.
+
+**Full description** - HTML describing the problem.
+
+**Skeleton code** - The code that is provided to the student as a starting
+point.  For example, in a **JAVA_METHOD** exercise you could define the
+method with an empty body for the student to complete.
