@@ -7,6 +7,8 @@ Welcome to the CloudCoder wiki!
 [[Using]] - Documentation on using CloudCoder (creating courses,
 writing exercises, sharing and importing exercises, etc.)
 
+[[ReportingBugs]] - What to do if you find a bug in CloudCoder
+
 [[Screenshots]] - Screenshots of CloudCoder in action
 
 [[Downloads]] - Downloads of pre-compiled CloudCoder binaries
