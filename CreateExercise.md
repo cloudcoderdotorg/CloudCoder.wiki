@@ -114,3 +114,19 @@ There are a couple of things to be aware of when writing regular expressions:
 * The output of an input prompt may appear on the line containing the
   program output you want to check, hence the ^.\* at the beginning of
   the regular expression.
+* You may want to allow variations in whitespace, so use \\s* for optional
+  whitespace and \\s+ for mandatory whitespace.  Using \\s* for trailing
+  whitespace is also a good idea.
+* If the regular expression ends in $i, then matching will be
+  case-insensitive. (Note that the $ is an end-of-line anchor.)
+
+The regular expression syntax supported is the one supported by the
+[java.util.regex.Pattern](http://docs.oracle.com/javase/6/docs/api/java/util/regex/Pattern.html)
+class.
+
+For the other types of exercises (such as **JAVA_METHOD**, **PYTHON_FUNCTION**, etc.)
+the test output is a literal value against which the return value of the
+submitted method/function will be checked for equality.  Note that for
+**JAVA_METHOD** submissions, both the expected test output and the
+method return value are typecast to **Object**, then the **equals** method
+is used for the comparison.
