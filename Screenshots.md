@@ -11,3 +11,7 @@ Working on a C exercise:
 Editing a C exercise:
 
 ![Editing a C exercise](img/screenshot-editproblem.png)
+
+Showing statistics for an exercise in one section of a course:
+
+![Exercise stats](img/screenshot-problemstats.png)
