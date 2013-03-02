@@ -32,7 +32,7 @@ test cases will be judged:
   against an expected value using the **==** operator.
 
 **Problem name** - the (brief) name of the exercise.  *Important*: for the
-problem types in which the student writes a method or function (**JAVA_METHOD**,
+problem types in which the student writes a method or function (such as **JAVA_METHOD**,
 **PYTHON_FUNCTION**, **C_FUNCTION**, and **RUBY_FUNCTION**) the problem name
 *must* be the name of the method/function.  For the other problem types,
 it is free form.
