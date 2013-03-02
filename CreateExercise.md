@@ -109,7 +109,7 @@ then your regular expression might be
 
     ^.*Answer\s+is\s*:\s*42\s*$i
 
-There are a couple of things to be aware of when writing regular expressions:
+There are a few things to be aware of when writing regular expressions:
 
 * The output of an input prompt may appear on the line containing the
   program output you want to check, hence the ^.\* at the beginning of
@@ -130,3 +130,12 @@ submitted method/function will be checked for equality.  Note that for
 **JAVA_METHOD** submissions, both the expected test output and the
 method return value are typecast to **Object**, then the **equals** method
 is used for the comparison.
+
+**Secret** - If this is checked, the test case is a "secret" test, in which the
+test input, expected test output, and the program's output are not revealed
+to students.  Note that the existence of the test case and the name of the test
+case *are* revealed.  Using secret tests may be useful for exercises given
+as quizzes, since they avoid revealing information that students could use to
+"game" the quiz (by making the submission a series of if/else tests checking
+specific inputs and producing specific outputs without any actual
+computation.)
