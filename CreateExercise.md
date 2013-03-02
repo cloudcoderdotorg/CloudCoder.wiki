@@ -42,3 +42,16 @@ it is free form.
 **Skeleton code** - The code that is provided to the student as a starting
 point.  For example, in a **JAVA_METHOD** exercise you could define the
 method with an empty body for the student to complete.
+
+**Author name**, **Author email**, **Author website** - Information identifying
+the author of the exercise.  These should be filled in automatically based on
+your user account information.
+
+**Creation date** - When the exercise was created.  Will be initialized automatically
+to the current date.
+
+**License** - The terms under which the exercise may be redistributed.  If you
+choose **NOT_REDISTRIBUTABLE**, the exercise may not be redistributed.
+If you choose any other value, it allows the exercise to be uploaded to
+the [CloudCoder exercise repository](https://cloudcoder.org/repo) so that
+it can be used by other CloudCoder users.
