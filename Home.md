@@ -12,5 +12,7 @@ writing exercises, sharing and importing exercises, etc.)
 [[Screenshots]] - Screenshots of CloudCoder in action
 
 [[Downloads]] - Downloads of pre-compiled CloudCoder binaries
+(note that you will usually not need to download these directly:
+see the [[Install]] page)
 
 [[Hacking]] - information for people interested in hacking on CloudCoder
