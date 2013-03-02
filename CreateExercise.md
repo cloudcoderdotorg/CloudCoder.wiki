@@ -5,6 +5,10 @@ button to create a new exercise.
 You can edit an existing exercise by going to the problems page,
 selecting an exercise in the list, and clicking the **Edit** button.
 
+Suggestion: import an exercise from the [exercise repository](https://cloudcoder.org/repo)
+to see how it is written.  These exercises should serve as a useful reference
+for writing new exercises.
+
 **Problem Type** - this selects the programming langauge and how the
 test cases will be judged:
 
