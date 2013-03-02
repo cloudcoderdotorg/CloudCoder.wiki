@@ -5,7 +5,7 @@ button to create a new exercise.
 You can edit an existing exercise by going to the problems page,
 selecting an exercise in the list, and clicking the **Edit** button.
 
-*Important*: periodically, you should use the **Save problem!** button
+*Important*: Periodically, you should use the **Save problem!** button
 to save your work.
 
 Suggestion: import an exercise from the [exercise repository](https://cloudcoder.org/repo)
@@ -72,3 +72,28 @@ it can be used by other CloudCoder users.
 visible to students.  You will want to leave this unchecked at first, since some
 testing and re-editing is typically required before an exercise is ready to give
 to students.
+
+# Test cases
+
+Every exercise should have at least one test case.  To add a test case, click the
+**Add test case** button.  (You may need to scroll down to see this button.)
+
+Writing good test cases is generally the most challenging part of creating
+an exercise.  The test cases should test typical inputs and unusual inputs.
+If at all possible, it is nice to include test cases that award partial
+credit to a partially working submission (although this is hard to do).
+
+There are several fields to edit for each test case.
+
+**Test case name** - a name for the test case.  You may wish to use this as
+description of what the test case is testing.
+
+**Test input** - the input for the test case.  For **C_PROGRAM** and **JAVA_PROGRAM**
+exercises, this is text that will be sent to the program's standard input.
+For the other exercise types, this should be a list of literal arguments.
+For example, to test a **C_FUNCTION** submission that takes two integer arguments,
+you might specify the test input as
+
+    2, 3
+
+to pass the integer values 2 and 3.
