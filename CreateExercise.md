@@ -9,6 +9,8 @@ Suggestion: import an exercise from the [exercise repository](https://cloudcoder
 to see how it is written.  These exercises should serve as a useful reference
 for writing new exercises.
 
+# Exercise fields
+
 **Problem Type** - this selects the programming langauge and how the
 test cases will be judged:
 
@@ -59,3 +61,11 @@ choose **NOT_REDISTRIBUTABLE**, the exercise may not be redistributed.
 If you choose any other value, it allows the exercise to be uploaded to
 the [CloudCoder exercise repository](https://cloudcoder.org/repo) so that
 it can be used by other CloudCoder users.
+
+**When assigned**, **When due** - the dates/times when an exercise is assigned
+(when students are expected to start working on it) and when it is due.
+
+**Problem visible to students** - if checked, the exercise will be immediately
+visible to students.  You will want to leave this unchecked at first, since some
+testing and re-editing is typically required before an exercise is ready to give
+to students.
