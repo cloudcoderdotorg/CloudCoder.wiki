@@ -5,7 +5,7 @@ language ("c" for C/C++, "java" for Java, etc.)  You can try additional search t
 (such as "loop" for loop exercises.)
 
 When you find an exercise you want to import, copy its hash code to the clipboard.
-In CloudCoder, select a course and click the **Problem** button in the upper left.
+In CloudCoder, select a course and click the **Problems** button in the upper left.
 Click the **Import** button.  Enter the hash code in the "Exercise hash" box.
 Then, click the **Import exercise!** button.  Note that you will need to change
 the visibility of the exercise to true before students will be able to see it.
