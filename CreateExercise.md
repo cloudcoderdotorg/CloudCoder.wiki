@@ -1,5 +1,9 @@
 To create an exercise, select a course and press the **Problems** button
-(in the top left of the screen.)  Then edit the information.
+(in the top left of the screen.)  On the problems page, click the **New**
+button to create a new exercise.
+
+You can edit an existing exercise by going to the problems page,
+selecting an exercise in the list, and clicking the **Edit** button.
 
 **Problem Type** - this selects the programming langauge and how the
 test cases will be judged:
