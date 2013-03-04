@@ -1,4 +1,5 @@
-CloudCoder is a web-based programming exercise system.  It allows
+CloudCoder is a web-based programming exercise system
+(heavily inspired by [CodingBat](http://codingbat.com).  It allows
 instructors in computer programming courses to assign short exercises
 to students to help them learn and practice concepts and
 techniques.  It supports exercises in C/C++, Java, Python, and Ruby.
