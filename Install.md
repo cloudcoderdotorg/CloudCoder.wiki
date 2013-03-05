@@ -5,6 +5,11 @@ If you encounter any issues installing CloudCoder, please
 in our issue tracker.  Also, emailing dhovemey@ycp.edu wouldn't
 be a bad idea.
 
+Our goal is to make installing and maintaining CloudCoder super easy.  If you
+have any suggestions on how we do a better job of achieving this goal,
+please let us know!  Just create a new issue in the
+[issue tracker](https://github.com/cloudcoderdotorg/CloudCoder/issues).
+
 ## Installation
 
 [[Bootstrap]] - Setting up a new CloudCoder installation: read this first.
