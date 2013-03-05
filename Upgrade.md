@@ -45,3 +45,33 @@ java -jar cloudcoderApp-vYYY.jar start
 ```
 
 Replace `XXX` with the old version and `YYY` with the new version.
+
+## Upgrading the builder
+
+Upgrading the builder is very similar to upgrading the webapp.
+Log into the `cloud` account on the build server, and then change directory
+to the `builder` subdirectory of the `cloud` user's home directory.
+Run the `ls` command and make a note of the current version.
+Then run the following commands, replacing `XXX` with the
+current builder version:
+
+```bash
+java -jar cloudcoderBuilder-vXXX.jar upgrade
+```
+
+If a more recent version is available and the `upgrade` command succeeds,
+you will see a message of the form
+
+```text
+Success! Upgraded jar file is cloudcoderBuilder-vYYY.jar
+```
+
+where `YYY` is the latest version.  Shutdown the old builder and
+start the new one by running the following commands:
+
+```bash
+java -jar cloudcoderBuilder-vXXX.jar shutdown
+java -jar cloudcoderBuilder-vYYY.jar start
+```
+
+substituting the old version for `XXX` an the new version for `YYY`.
