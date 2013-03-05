@@ -66,7 +66,7 @@ you will see a message of the form
 Success! Upgraded jar file is cloudcoderBuilder-vYYY.jar
 ```
 
-where `YYY` is the latest version.  Shutdown the old builder and
+where `YYY` is the latest version.  Shut down the old builder and
 start the new one by running the following commands:
 
 ```bash
