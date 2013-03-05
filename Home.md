@@ -2,7 +2,7 @@ Welcome to the CloudCoder wiki!
 
 [[About]] - Information about CloudCoder
 
-[[Install]] - How to install and configure CloudCoder
+[[Install]] - How to install, configure, and update CloudCoder
 
 [[Using]] - Documentation on using CloudCoder (creating courses,
 writing exercises, sharing and importing exercises, etc.)
