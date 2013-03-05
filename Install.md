@@ -17,7 +17,7 @@ please let us know!  Just create a new issue in the
 [[PostInstall]] - Things you can configure after the initial
 setup: read this next.
 
-[[Upgrade]] - How to upgrade CloudCoder to the most-recent version.
+[[Upgrade]] - How to upgrade CloudCoder to the most recent version.
 
 ## Additional Resources
 
