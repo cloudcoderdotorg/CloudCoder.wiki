@@ -1,8 +1,16 @@
 Pre-compiled Binary Downloads
 =====================
 
-v0.0.5<br/>
+v0.0.6<br/>
 (SIGCSE 2013 release)<br/>
+2013-03-07 07:49
+
+> [cloudcoderApp-v0.0.6.jar](https://s3.amazonaws.com/cloudcoder-binaries/cloudcoderApp-v0.0.6.jar)
+
+> [cloudcoderBuilder-v0.0.6.jar](https://s3.amazonaws.com/cloudcoder-binaries/cloudcoderBuilder-v0.0.6.jar)
+
+=====================
+v0.0.5<br/>
 2013-03-05 22:37<br/>
 
 > [cloudcoderApp-v0.0.5.jar](https://s3.amazonaws.com/cloudcoder-binaries/cloudcoderApp-v0.0.5.jar)
