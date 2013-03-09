@@ -41,8 +41,7 @@ sudo systemctl start mysqld.service
 You may also need to configure a password for the MySQL root user.
 
 ```bash
-/usr/bin/mysqladmin -u root password 'new-password'
-/usr/bin/mysqladmin -u root -h hostname password 'new-password'
+sudo /usr/bin/mysqladmin -u root password 'new-password'
 ```
 
 (Replace `new-password` with the actual root user password.)
