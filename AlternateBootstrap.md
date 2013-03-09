@@ -4,7 +4,7 @@ on some variety of Linux or Unix other than Ubuntu or Debian.
 
 Note that these instructions are a work in progress.
 
-# Install required packages
+## Install required packages
 
 You should install
 
@@ -46,7 +46,7 @@ sudo /usr/bin/mysqladmin -u root password 'new-password'
 
 (Replace `new-password` with the actual root user password.)
 
-# Create CloudCoder database and database user
+## Create CloudCoder database and database user
 
 CloudCoder needs a database in which to store the exercises, user information,
 submissions, etc.  It also needs a database user account with which to
@@ -65,7 +65,7 @@ Replace `ccuserpassword` with the password you would like to use for the
 MySQL `cloudcoder` user.  For each command, you will be prompted
 to enter the password for the MySQL `root` user.
 
-# Install the webapp
+## Install the webapp
 
 Log into the server you will use to host the web application.
 Create a `cloud` user account, which is the user under which the
