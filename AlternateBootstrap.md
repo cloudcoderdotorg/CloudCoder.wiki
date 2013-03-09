@@ -19,9 +19,41 @@ For example (if you are running a Linux distribution which uses the
 sudo yum install java-1.6.0-openjdk.x86_64 mysql mysql-server httpd mod_ssl
 ```
 
-(Note that in the command above `httpd` is Apache.) You will need to
+(Note that in the command above `httpd` is Apache.)
+
+You will need to
 consult your distribution's documentation to determine which packages
 you need and how to install them.
+
+You may need to start the MySQL server: one of the following commands
+may work:
+
+```bash
+# Works on Amazon Linux
+sudo /etc/init.d/mysqld start
+```
+
+```bash
+# Works on Fedora?
+sudo systemctl start mysqld.service
+```
+
+You may also need to configure a password for the MySQL root user.
+
+```bash
+/usr/bin/mysqladmin -u root password 'new-password'
+/usr/bin/mysqladmin -u root -h hostname password 'new-password'
+```
+
+(Replace `new-password` with the actual root user password.)
+
+# Create CloudCoder database and database user
+
+CloudCoder needs a database in which to store the exercises, user information,
+submissions, etc.  It also needs a database user account with which to
+access this database.
+
+You should be able to use the following 
 
 # Install the webapp
 
