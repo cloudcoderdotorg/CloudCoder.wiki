@@ -12,7 +12,11 @@ please let us know!  Just create a new issue in the
 
 ## Installation
 
-[[Bootstrap]] - Setting up a new CloudCoder installation: read this first.
+[[Bootstrap]] - Setting up a new CloudCoder installation on an Ubuntu
+or Debian server: read this first.
+
+[[AlternateBootstrap]] - Setting up a new CloudCoder installation on some other
+variety of Linux (such as Fedora).
 
 [[PostInstall]] - Things you can configure after the initial
 setup: read this next.
