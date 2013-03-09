@@ -52,7 +52,18 @@ CloudCoder needs a database in which to store the exercises, user information,
 submissions, etc.  It also needs a database user account with which to
 access this database.
 
-You should be able to use the following 
+You should be able to use the following commands:
+
+```bash
+mysql --user=root --pass \
+--execute="create user 'cloudcoder'@'localhost' identified by 'ccuserpassword'"
+mysql --user=root --pass \
+--execute="grant all on cloudcoderdb.* to 'cloudcoder'@'localhost'"
+```
+
+Replace `ccuserpassword` with the password you would like to use for the
+MySQL `cloudcoder` user.  For each command, you will be prompted
+to enter the password for the MySQL `root` user.
 
 # Install the webapp
 
