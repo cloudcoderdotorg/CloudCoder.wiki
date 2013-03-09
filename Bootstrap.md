@@ -11,6 +11,8 @@ You will need two (or more) servers running Ubuntu Linux.
 (We *believe* that these instructions should also work fine for
 any recent version of Debian Linux: [let us know](mailto:dhovemey@ycp.edu)
 if you try this on Debian and run into a problem.)
+If you are using a version of Linux or Unix other than Ubuntu
+or Debian, see the [[AlternateBootstrap]] instructions.
 
 The *webapp server* will host the CloudCoder web application.
 This server should have 512M or more of RAM and 2G or more of
