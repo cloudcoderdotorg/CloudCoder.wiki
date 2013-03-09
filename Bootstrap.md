@@ -121,7 +121,7 @@ following web page:
   https://ec2-107-22-92-250.compute-1.amazonaws.com/cloudcoder
 
 Note that no builders are running, so you won't be able to
-test submissions yet.  The builder jar file (cloudcoderBuilder-0.0.0.jar)
+test submissions yet.  The builder jar file (cloudcoderBuilder-v0.0.6.jar)
 is in the /home/ubuntu directory: you will need to copy
 it to the server(s) which will be responsible for building
 and testing submissions.
