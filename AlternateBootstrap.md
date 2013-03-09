@@ -12,8 +12,8 @@ You should install
 * MySQL (version 5 or later)
 * Apache (version 2 or later), with SSL
 
-For example (if you are running a Linux distribution which uses the
-`yum` package manager):
+For example, if you are running a Linux distribution which uses the
+`yum` package manager, the command might be something like:
 
 ```bash
 sudo yum install java-1.6.0-openjdk.x86_64 mysql mysql-server httpd mod_ssl
@@ -22,7 +22,7 @@ sudo yum install java-1.6.0-openjdk.x86_64 mysql mysql-server httpd mod_ssl
 (Note that in the command above `httpd` is Apache.)
 
 You will need to
-consult your distribution's documentation to determine which packages
+consult your distribution's documentation to determine exactly which packages
 you need and how to install them.
 
 You may need to start the MySQL server: one of the following commands
