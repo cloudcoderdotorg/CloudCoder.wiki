@@ -13,3 +13,24 @@ webapp will run.  For example, using the `useradd` command:
 ```bash
 sudo useradd cloud
 ```
+ Switch over to running as the `cloud` user:
+
+```bash
+sudo su cloud
+cd /home/cloud
+```
+
+Create a `webapp` directory under the `cloud` user's home directory
+and navigate into it:
+
+```bash
+mkdir -p webapp
+cd webapp
+```
+
+Download the latest version of the CloudCoder webapp:
+
+```bash
+wget http://s3.amazonaws.com/cloudcoder-binaries/LATEST
+wget http://s3.amazonaws.com/cloudcoder-binaries/cloudcoderApp-`cat LATEST`.jar
+```
