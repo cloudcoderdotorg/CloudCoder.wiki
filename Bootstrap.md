@@ -8,6 +8,9 @@ comfortable running Linux commands using ssh.
 # Prerequisites
 
 You will need two (or more) servers running Ubuntu Linux.
+(We *believe* that these instructions should also work fine for
+any recent version of Debian Linux: [let us know](dhovemey@ycp.edu)
+if you try this on Debian and run into a problem.)
 
 The *webapp server* will host the CloudCoder web application.
 This server should have 512M or more of RAM and 2G or more of
