@@ -4,6 +4,25 @@ on some variety of Linux or Unix other than Ubuntu or Debian.
 
 Note that these instructions are a work in progress.
 
+# Install required packages
+
+You should install
+
+* OpenJDK (1.6 or later)
+* MySQL (version 5 or later)
+* Apache (version 2 or later), with SSL
+
+For example (if you are running a Linux distribution which uses the
+`yum` package manager):
+
+```bash
+sudo yum install java-1.6.0-openjdk.x86_64 mysql mysql-server httpd mod_ssl
+```
+
+(Note that in the command above `httpd` is Apache.) You will need to
+consult your distribution's documentation to determine which packages
+you need and how to install them.
+
 # Install the webapp
 
 Log into the server you will use to host the web application.
