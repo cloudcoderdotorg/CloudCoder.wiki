@@ -95,3 +95,11 @@ Download the latest version of the CloudCoder webapp:
 wget http://s3.amazonaws.com/cloudcoder-binaries/LATEST
 wget http://s3.amazonaws.com/cloudcoder-binaries/cloudcoderApp-`cat LATEST`.jar
 ```
+
+## Configure the webapp
+
+Run the following command to configure CloudCoder:
+
+```bash
+java -jar cloudcoderApp-v*.jar configure
+```
