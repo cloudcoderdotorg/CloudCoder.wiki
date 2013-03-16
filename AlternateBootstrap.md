@@ -259,6 +259,7 @@ certificate.  For example, this is true on Amazon Linux (and perhaps CentOS and 
 
 If your distribution does not configure a self-signed certificate for
 Apache automatically, you will need to create one an install it as follows.
+Otherwise you can skip the following section.
 
 ### Installing a self-signed certificate
 
@@ -278,5 +279,26 @@ In the second command (generating the CSR), you can just accept the
 default values.
 
 The certificate and private key will need to be installed in a location
-where the Apache server can find them.  For example:
+where the Apache server can find them.  For example (for CentOS):
 
+```bash
+sudo cp ca.crt /etc/pki/tls/certs
+sudo cp ca.key /etc/pki/tls/private/ca.key
+sudo cp ca.csr /etc/pki/tls/private/ca.csr
+```
+
+Then, edit the Apache SSL configuration file (e.g., `/etc/httpd/conf.d/ssl.conf` on CentOS)
+to point to your self-signed certificate:
+
+```text
+SSLCertificateFile /etc/pki/tls/certs/ca.crt
+SSLCertificateKeyFile /etc/pki/tls/private/ca.key
+```
+
+Note that the private key file should be readable only by the
+`root` user.  You can ensure this using the commands:
+
+```bash
+sudo chown root /etc/pki/tls/private/ca.key
+sudo chmod 0400 /etc/pki/tls/private/ca.key
+```
