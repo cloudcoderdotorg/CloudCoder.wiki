@@ -346,6 +346,10 @@ ProxyPassReverse /cloudcoder http://localhost:8081/cloudcoder
 </Proxy>
 ```
 
+Note: depending on how Apache is installed, you may also need to
+add `LoadModule` directives to ensure that `mod_proxy` and `mod_proxy_http`
+are available.  This should not be necessary on Amazon Linux and CentOS.
+
 Restart Apache: for example, on Amazon Linux/CentOS:
 
 ```bash
