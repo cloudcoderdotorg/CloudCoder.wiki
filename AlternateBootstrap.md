@@ -259,6 +259,8 @@ them to the webapp.
 It is possible that Apache is already configured to use a default self-signed
 certificate.  For example, this is true on Amazon Linux (and perhaps CentOS and RHEL).
 
+If you have a real SSL certificate, see the [[PostInstall]] instructions.
+
 If your distribution does not configure a self-signed certificate for
 Apache automatically, you will need to create one an install it as follows.
 Otherwise you can skip the following section.
@@ -303,4 +305,43 @@ Note that the private key file should be readable only by the
 ```bash
 sudo chown root /etc/pki/tls/private/ca.key
 sudo chmod 0400 /etc/pki/tls/private/ca.key
+```
+
+### Testing Apache/SSL
+
+You can test your Apache installation by using a web browser to
+navigate to
+
+```text
+https://hostname
+```
+
+where `hostname` is the hostname of your server.  If you see a test page,
+then you are in good shape.  Note that if you are using a self-signed
+certificate, your browser will issue a security warning.
+
+### Setting up Apache to forward connections to CloudCoder
+
+Once Apache and SSL are working, edit the Apache SSL configuration
+file (e.g., `` on Amazon Linux and CentOS)
+to set up Apache as a reverse proxy for CloudCoder.
+
+Editing the file (replace with your Apache SSL config file if it is different):
+
+```bash
+sudo vi /etc/httpd/conf.d/ssl.conf
+```
+
+Find the line in the file that begins with something like `<VirtualHost _default:443>`.
+Add the following lines underneath:
+
+```text
+# Transparently proxy requests for /cloudcoder to the
+# CloudCoder Jetty server
+ProxyPass /demo http://localhost:8081/cloudcoder
+ProxyPassReverse /demo http://localhost:8081/cloudcoder
+<Proxy http://localhost:8081/demo>
+    Order Allow,Deny
+    Allow from all
+</Proxy>
 ```
