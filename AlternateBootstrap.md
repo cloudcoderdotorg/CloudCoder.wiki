@@ -120,7 +120,8 @@ directory is not important, so you can enter any value.
 For most of the options, just pick the default.  Make sure you
 enter the password for the MySQL user account
 you created earlier in place of `ccuserpassword`.
-Also: when prompted to enter the name of the jar file to configure,
+Enter your server's hostname when prompted.
+When prompted to enter the name of the jar file to configure,
 enter the exact filename of the jar file you downloaded.
 This will be something like `cloudcoderApp-v0.0.7.jar`.
 (Use the `ls` command to find out the filename.)
