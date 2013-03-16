@@ -248,3 +248,20 @@ Registering initial user for demo course...
 Creating sample problems in demo course...
 Success!
 ```
+
+## Configure Apache
+
+Next, configure Apache so that it accepts SSL connections and forwards
+them to the webapp.
+
+You will need an SSL certificate.  You can generate a self-signed certificate as
+follows (source: (CentOS wiki)[http://wiki.centos.org/HowTos/Https]):
+
+```bash
+openssl genrsa -out ca.key 1024
+openssl req -new -key ca.key -out ca.csr
+openssl x509 -req -days 365 -in ca.csr -signkey ca.key -out ca.crt
+```
+
+The certificate and private key will need to be installed in a location
+where the Apache server can find them.
