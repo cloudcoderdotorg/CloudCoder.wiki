@@ -323,7 +323,7 @@ certificate, your browser will issue a security warning.
 ### Setting up Apache to forward connections to CloudCoder
 
 Once Apache and SSL are working, edit the Apache SSL configuration
-file (e.g., `` on Amazon Linux and CentOS)
+file (e.g., `/etc/httpd/conf.d/ssl.conf` on Amazon Linux and CentOS)
 to set up Apache as a reverse proxy for CloudCoder.
 
 Editing the file (replace with your Apache SSL config file if it is different):
@@ -338,10 +338,27 @@ Add the following lines underneath:
 ```text
 # Transparently proxy requests for /cloudcoder to the
 # CloudCoder Jetty server
-ProxyPass /demo http://localhost:8081/cloudcoder
-ProxyPassReverse /demo http://localhost:8081/cloudcoder
-<Proxy http://localhost:8081/demo>
+ProxyPass /cloudcoder http://localhost:8081/cloudcoder
+ProxyPassReverse /cloudcoder http://localhost:8081/cloudcoder
+<Proxy http://localhost:8081/cloudcoder>
     Order Allow,Deny
     Allow from all
 </Proxy>
+```
+
+Restart Apache: for example, on Amazon Linux/CentOS:
+
+```bash
+sudo /etc/init.d/httpd restart
+```
+
+## Starting the CloudCoder webapp
+
+Once Apache has been configured as a reverse proxy, you can start
+the CloudCoder webapp:
+
+```bash
+sudo su cloud
+cd /home/cloud/webapp
+java -jar cloudcoderApp-v*.jar start
 ```
