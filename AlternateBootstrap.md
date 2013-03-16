@@ -38,6 +38,13 @@ sudo /etc/init.d/mysqld start
 sudo systemctl start mysqld.service
 ```
 
+You may need to configure the system so that MySQL starts automatically.
+For example, on Amazon Linux this is
+
+```bash
+sudo chkconfig mysqld on
+```
+
 You may also need to configure a password for the MySQL root user.
 
 ```bash
