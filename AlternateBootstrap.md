@@ -10,7 +10,7 @@ You should install
 
 * OpenJDK (1.6 or later)
 * MySQL (version 5 or later)
-* Apache (version 2 or later), with SSL
+* Apache (version 2 or later), with `mod_ssl` and `mod_proxy`
 * OpenSSL
 
 For example, if you are running a Linux distribution which uses the
@@ -20,7 +20,9 @@ For example, if you are running a Linux distribution which uses the
 sudo yum install java-1.6.0-openjdk.x86_64 mysql mysql-server httpd mod_ssl openssl
 ```
 
-(Note that in the command above `httpd` is Apache.)
+Note that in the command above `httpd` is Apache.  Also, the command above
+assumes that `mod_proxy` is installed automatically.  (If your distribution
+makes `mod_proxy` available as a separate package, make sure you install it.)
 
 You will need to
 consult your distribution's documentation to determine exactly which packages
