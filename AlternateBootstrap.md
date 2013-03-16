@@ -2,7 +2,9 @@ This web page contains instructions for installing and configuring CloudCoder
 on some variety of Linux or Unix other than Ubuntu or Debian.
 (If you can use Ubuntu or Debian, use the [[Bootstrap]] instructions.)
 
-Note that these instructions are a work in progress.
+Note that these instructions are a work in progress.  Please email
+[dhovemey@ycp.edu](mailto:dhovemey@ycp.edu) if you find an error or
+you have suggestions for how to improve these instructions.
 
 ## Install required packages
 
