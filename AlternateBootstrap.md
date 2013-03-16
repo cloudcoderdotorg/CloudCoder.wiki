@@ -34,7 +34,7 @@ You may need to start the MySQL server: one of the following commands
 may work:
 
 ```bash
-# Works on Amazon Linux
+# Works on Amazon Linux / CentOS
 sudo /etc/init.d/mysqld start
 ```
 
