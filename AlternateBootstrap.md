@@ -114,8 +114,8 @@ java -jar cloudcoderApp-v*.jar configure
 Here is a sample transcript.  Note that the value for the GWT SDK
 directory is not important, so you can enter any value.
 For most of the options, just pick the default.  Make sure you
-enter the username and password for the MySQL user account
-you created earlier.
+enter the password for the MySQL user account
+you created earlier in place of `ccuserpassword`.
 
 ```text
 Do you want to read new configuration properties from a file?
@@ -131,9 +131,9 @@ Where is your GWT SDK installed (the directory with webAppCreator in it)?
 ########################################################################
 
 What MySQL username will the webapp use to connect to the database?
-[default: ] ==> root
+[default: ] ==> cloudcoder
 What MySQL password will the webapp use to connect to the database?
-[default: ] ==> root
+[default: ] ==> ccuserpassword
 What MySQL database will contain the CloudCoder tables?
 [default: cloudcoderdb] ==> 
 What host will CloudCoder connect to to access the MySQL database?
@@ -190,4 +190,56 @@ What is the name of the jarfile containing all of the code for CloudCoder?
 [default: cloudcoderApp.jar] ==> cloudcoderApp-v0.0.7.jar
 Creating new keystore keystore.jks...
 Wrote new configuration properties to cloudcoder.properties contained in jarfile cloudcoderApp-v0.0.7.jar
+```
+
+Next, create the CloudCoder database with the command:
+
+```bash
+java -jar cloudcoderApp-v*.jar createdb
+```
+
+You will be prompted to create an initial user account. Example transcript:
+
+```text
+Please enter some information needed to configure the Cloudcoder
+database.  (Hit enter to accept a default value, if there is one.)
+Enter a username for your CloudCoder account: 
+[default: ] ==> dhovemey
+Enter a password for your CloudCoder account
+[default: ] ==> hax0r4l1f3
+What is your first name?
+[default: ] ==> David
+What is your last name?
+[default: ] ==> Hovemeyer
+What is your email address?
+[default: ] ==> dhovemey@ycp.edu
+What is your website URL?
+[default: ] ==> http://faculty.ycp.edu/~dhovemey
+What is your institution name (e.g, 'Unseen University')?
+[default: ] ==> York College of Pennsylvania
+Enter the URL of the exercise repository
+[default: https://cloudcoder.org/repo] ==> 
+Creating database
+Creating schema version table...
+Creating table cc_changes
+Creating table cc_configuration_settings
+Creating table cc_courses
+Creating table cc_course_registrations
+Creating table cc_events
+Creating table cc_problems
+Creating table cc_submission_receipts
+Creating table cc_terms
+Creating table cc_test_cases
+Creating table cc_test_results
+Creating table cc_users
+Creating table cc_quizzes
+Creating table cc_modules
+Creating table cc_started_quizzes
+Adding configuration settings...
+Creating terms...
+Creating demo course...
+Creating initial user...
+Registering initial user for demo course...
+Creating sample problems in demo course...
+Success!
 ```
