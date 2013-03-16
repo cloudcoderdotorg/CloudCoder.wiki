@@ -367,3 +367,12 @@ sudo su cloud
 cd /home/cloud/webapp
 java -jar cloudcoderApp-v*.jar start
 ```
+
+At this point, you should be able to open the URL
+
+```text
+https://hostname/cloudcoder
+```
+
+in your web browser (replacing `hostname` with your server's hostname)
+and see the CloudCoder login page.
