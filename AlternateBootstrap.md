@@ -41,11 +41,12 @@ sudo /etc/init.d/mysqld start
 sudo systemctl start mysqld.service
 ```
 
-You may need to configure the system so that MySQL starts automatically.
-For example, on Amazon Linux this is
+You may need to configure the system so that MySQL and Apache start automatically.
+For example, on Amazon Linux and CentOS this is
 
 ```bash
 sudo chkconfig mysqld on
+sudo chkconfig httpd on
 ```
 
 You may also need to configure a password for the MySQL root user.
