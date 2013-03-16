@@ -254,6 +254,9 @@ Success!
 Next, configure Apache so that it accepts SSL connections and forwards
 them to the webapp.
 
+**Important**: run the commands in this section as a user that can
+use the `sudo` command to execute commands with superuser privileges.
+
 You will need an SSL certificate.  You can generate a self-signed certificate as
 follows (source: [CentOS wiki](http://wiki.centos.org/HowTos/Https)):
 
@@ -263,5 +266,9 @@ openssl req -new -key ca.key -out ca.csr
 openssl x509 -req -days 365 -in ca.csr -signkey ca.key -out ca.crt
 ```
 
+In the second command (generating the CSR), you can just accept the
+default values.
+
 The certificate and private key will need to be installed in a location
-where the Apache server can find them.
+where the Apache server can find them.  For example:
+
