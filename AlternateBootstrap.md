@@ -255,7 +255,7 @@ Next, configure Apache so that it accepts SSL connections and forwards
 them to the webapp.
 
 You will need an SSL certificate.  You can generate a self-signed certificate as
-follows (source: (CentOS wiki)[http://wiki.centos.org/HowTos/Https]):
+follows (source: [CentOS wiki](http://wiki.centos.org/HowTos/Https)):
 
 ```bash
 openssl genrsa -out ca.key 1024
