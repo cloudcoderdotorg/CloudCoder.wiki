@@ -377,3 +377,24 @@ https://hostname/cloudcoder
 
 in your web browser (replacing `hostname` with your server's hostname)
 and see the CloudCoder login page.
+
+## Configure the builder
+
+One you have the webapp working, you can download and configure the builder.
+As the `cloud` user, cd to `/home/cloud/webapp` and run the comand
+
+```bash
+wget http://s3.amazonaws.com/cloudcoder-binaries/cloudcoderBuilder-`cat LATEST`.jar
+```
+
+Then, configure the builder to match the configuration of the webapp:
+
+```bash
+java -jar cloudcoderBuilder-v*.jar configure \
+  --editJar=cloudcoderBuilder-`cat LATEST`.jar \
+  --fromWebappJar=cloudcoderApp-`cat LATEST`.jar
+```
+
+At this point you can copy the configured `cloudcoderBuilder-vXXX.jar` (where `XXX`
+is the latest version) onto the server you will use to build and test submissions.
+See the "Installing the Builder" section in the [[Bootstrap]] instructions.
