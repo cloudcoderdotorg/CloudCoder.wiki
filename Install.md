@@ -16,7 +16,7 @@ please let us know!  Just create a new issue in the
 or Debian Linux server: read this first.
 
 [[AlternateBootstrap]] - Setting up a new CloudCoder installation on some other
-variety of Linux or Unix (such as Fedora).
+variety of Linux or Unix (such as Amazon Linux or Fedora).
 
 [[PostInstall]] - Things you can configure after the initial
 setup: read this next.
