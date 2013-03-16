@@ -263,7 +263,10 @@ them to the webapp.
 It is possible that Apache is already configured to use a default self-signed
 certificate.  For example, this is true on Amazon Linux (and perhaps CentOS and RHEL).
 
-If you have a real SSL certificate, see the [[PostInstall]] instructions.
+If you have a real SSL certificate, install it instead of the
+self-signed certificate described below.  (Note that you may need
+to set the `SSLCertificateChainFile` option if your SSL certificate
+authority issued you a chain certificate.)
 
 If your distribution does not configure a self-signed certificate for
 Apache automatically, you will need to create one an install it as follows.
