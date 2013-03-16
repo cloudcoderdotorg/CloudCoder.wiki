@@ -254,6 +254,14 @@ Success!
 Next, configure Apache so that it accepts SSL connections and forwards
 them to the webapp.
 
+It is possible that Apache is already configured to use a default self-signed
+certificate.  For example, this is true on Amazon Linux (and perhaps CentOS and RHEL).
+
+If your distribution does not configure a self-signed certificate for
+Apache automatically, you will need to create one an install it as follows.
+
+### Installing a self-signed certificate
+
 **Important**: run the commands in this section as a user that can
 use the `sudo` command to execute commands with superuser privileges.
 
