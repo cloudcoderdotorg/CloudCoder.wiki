@@ -119,6 +119,7 @@ you created earlier in place of `ccuserpassword`.
 Also: when prompted to enter the name of the jar file to configure,
 enter the exact filename of the jar file you downloaded.
 This will be something like `cloudcoderApp-v0.0.7.jar`.
+(Use the `ls` command to find out the filename.)
 
 ```text
 Do you want to read new configuration properties from a file?
