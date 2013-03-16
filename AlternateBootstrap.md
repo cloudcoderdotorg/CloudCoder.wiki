@@ -110,3 +110,84 @@ Run the following command to configure CloudCoder:
 ```bash
 java -jar cloudcoderApp-v*.jar configure
 ```
+
+Here is a sample transcript.  Note that the value for the GWT SDK
+directory is not important, so you can enter any value.
+For most of the options, just pick the default.  Make sure you
+enter the username and password for the MySQL user account
+you created earlier.
+
+```text
+Do you want to read new configuration properties from a file?
+[default: no] ==> no
+It looks like you have already configured CloudCoder.
+Use the previous configuration settings as defaults?
+[default: yes] ==> no
+Where is your GWT SDK installed (the directory with webAppCreator in it)?
+[default: ] ==> /home/dhovemey/gwt-2.5.0
+
+########################################################################
+ >>> Database configuration properties <<<
+########################################################################
+
+What MySQL username will the webapp use to connect to the database?
+[default: ] ==> root
+What MySQL password will the webapp use to connect to the database?
+[default: ] ==> root
+What MySQL database will contain the CloudCoder tables?
+[default: cloudcoderdb] ==> 
+What host will CloudCoder connect to to access the MySQL database?
+[default: localhost] ==> 
+If MySQL is running on a non-standard port, enter :XXXX (e.g, :8889 for MAMP).
+Just hit enter if MySQL is running on the standard port.
+[default: ] ==> 
+
+########################################################################
+ >>> Login service properties <<<
+########################################################################
+
+Which login service do you want to use (imap or database)?
+[default: database] ==> 
+
+########################################################################
+ >>> Builder properties <<<
+########################################################################
+
+What host will the CloudCoder webapp be running on?
+(This information is needed by the Builder so it knows how to connect
+to the webapp.)
+[default: localhost] ==> ec2-174-129-44-38.compute-1.amazonaws.com
+How many threads should the Builder use? (suggestion: 1 per core)
+[default: 2] ==> 
+What port will the CloudCoder webapp use to listen for connections from
+Builders?
+[default: 47374] ==> 
+
+########################################################################
+ >>> TLS/SSL (secure communication between webapp and builder(s) <<<
+########################################################################
+
+What is the hostname of your institution?
+[default: None] ==> 
+What is the name of the keystore that will store your public/private keypair?
+(A new keystore will be created if it doesn't already exist)
+[default: keystore.jks] ==> 
+What is the keystore/key password?
+[default: changeit] ==> 
+
+########################################################################
+ >>> Web server properties (webapp) <<<
+########################################################################
+
+What port will the CloudCoder web server listen on?
+[default: 8081] ==> 
+What context path should the webapp use?
+[default: /cloudcoder] ==> 
+Should the CloudCoder web server listen only on localhost?
+(Set this to 'true' if using a reverse proxy, which is recommended)
+[default: true] ==> 
+What is the name of the jarfile containing all of the code for CloudCoder?
+[default: cloudcoderApp.jar] ==> cloudcoderApp-v0.0.7.jar
+Creating new keystore keystore.jks...
+Wrote new configuration properties to cloudcoder.properties contained in jarfile cloudcoderApp-v0.0.7.jar
+```
