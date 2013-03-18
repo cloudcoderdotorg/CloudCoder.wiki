@@ -48,6 +48,9 @@ For example, on Amazon Linux and CentOS this is
 
 ```bash
 sudo chkconfig mysqld on
+```
+
+```bash
 sudo chkconfig httpd on
 ```
 
