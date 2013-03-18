@@ -97,6 +97,9 @@ sudo useradd cloud
 
 ```bash
 sudo su cloud
+```
+
+```bash
 cd /home/cloud
 ```
 
@@ -105,6 +108,9 @@ and navigate into it:
 
 ```bash
 mkdir -p webapp
+```
+
+```bash
 cd webapp
 ```
 
@@ -112,6 +118,9 @@ Download the latest version of the CloudCoder webapp:
 
 ```bash
 wget http://s3.amazonaws.com/cloudcoder-binaries/LATEST
+```
+
+```bash
 wget http://s3.amazonaws.com/cloudcoder-binaries/cloudcoderApp-`cat LATEST`.jar
 ```
 
