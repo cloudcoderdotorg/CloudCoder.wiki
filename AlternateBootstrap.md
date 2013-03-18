@@ -70,6 +70,9 @@ You should be able to use the following commands:
 ```bash
 mysql --user=root --pass \
 --execute="create user 'cloudcoder'@'localhost' identified by 'ccuserpassword'"
+```
+
+```bash
 mysql --user=root --pass \
 --execute="grant all on cloudcoderdb.* to 'cloudcoder'@'localhost'"
 ```
