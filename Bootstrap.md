@@ -176,7 +176,7 @@ Install software needed by the builder:
 
 ```bash
 sudo apt-get update
-sudo apt-get install openjdk-6-jre-headless gcc g++
+sudo apt-get install openjdk-6-jdk gcc g++
 ```
 
 Next, create a `builder` user account:
