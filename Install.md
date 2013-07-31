@@ -25,4 +25,7 @@ setup: read this next.
 
 ## Additional Resources
 
-[[UsingEC2]] - How to set up an Amazon EC2 server to run CloudCoder
+[[Provisioning]] - Recommendations for provisioning servers to run
+CloudCoder based on the number of students who will be using it.
+
+[[UsingEC2]] - How to set up an Amazon EC2 server to run CloudCoder.
