@@ -47,8 +47,15 @@ chmod a+x bootstrap.pl
 ./bootstrap.pl
 ```
 
-You will be prompted for some configuration information.  Here is an
-example transcript:
+You will be prompted for some configuration information.
+
+**Important note**: for the configurable options, such as the MySQL
+passwords, do *not* use a value that contains a comma.
+The `bootstrap.pl` script communicates options to commands using
+comma-separated lists in some cases, which won't work if any
+of the data values contain a comma.
+
+Here is an example transcript:
 
 ```text
 Welcome to the CloudCoder bootstrap script.
