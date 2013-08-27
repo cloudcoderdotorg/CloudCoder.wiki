@@ -170,6 +170,13 @@ as `waccount` and `baccount` ("webapp" and "builder" accounts).
 These might be the same (for example, **ubuntu** if you're using Amazon EC2).
 `waccount` should be the account you used to run the `bootstrap.pl` script.
 
+**Note**: Make sure that the file permissions on your `keyfile` do not allow
+other users to access its contents.  You can ensure this using the command
+
+```bash
+chmod 0600 keyfile
+```
+
 First, run the following commands on `localmachine` to copy the configured
 builder jar file from `webappserver` to `buildserver`:
 
