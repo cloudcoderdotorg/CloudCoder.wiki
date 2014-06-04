@@ -22,7 +22,7 @@ are an excellent option.  (CloudCoder runs well on an EC2 micro instance.)
 Our [[UsingEC2]] page describes how to provision an EC2 server.
 Other cloud hosting services should work
 well, too.  Make sure you choose Ubuntu Linux as the OS.
-(Ubuntu Server 12.04.1 LTS works well.)
+(Ubuntu Server 14.04 LTS works well.)
 
 The *build server* is a server that builds and tests student submissions.
 It does *not* need to be accessible via the internet, so if you have
