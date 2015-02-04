@@ -100,6 +100,8 @@ Write configuration file (cloudcoder.properties)?
 Writing properties...Done!
 ```
 
+Note that if you have the Google Eclipse plugin installed, it should have the GWT SDK installed somewhere within the Eclipse `plugins` directory.  Look for a directory that contains `webAppCreator` inside it, and use that directory as the GWT SDK directory.  (Or, you can download the standalone GWT SDK and use that.)
+
 **Step 7**. Create the webapp database by running the **CreateWebappDatabase** program as a Java application from the **CloudCoderModelObjectClassesPersistence** project.  You will enter some details about your CloudCoder account.  Example run:
 
 ```text
