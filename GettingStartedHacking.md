@@ -149,6 +149,6 @@ Success!
 
 Right-click on the **Builder2Server.java** in the **CloudCoderBuilder2** project (it's in the package that ends with **.server**) and choose Run As &rarr; Java Application; this is the component that builds and tests submissions.  Note that you will see a number of exceptions in the console window (connection refused): this is because the webapp is not running yet.  When the webapp is started the builder will connect and a message similar to "2013-08-16 10:09:53,609 Builder2Server INFO  - Connected!" will be shown in the console.  In general, it's fine to leave the builder running and start and stop the webapp as needed.
 
-Next, right click on **CloudCoder.gwt.xml** in the **org.cloudcoder.app** package in the **CloudCoder** project, then choose Run As &rarr; Web Application; this starts the web application in development mode.  You should see a URL in the **Development Mode** tab.
+Next, right click on **CloudCoder.gwt.xml** in the **org.cloudcoder.app** package in the **CloudCoder** project, then choose Run As &rarr; Web Application (GWT Super Dev Mode): this starts the web application in "super dev" mode.  You should see a URL in the **Development Mode** tab.
 
-**Step 9**. Copy the development mode URL into your web browser.  You will probably need to install the GWT development mode plugin.  When you see the login screen, enter your CloudCoder username and password and you should be in business.
+**Step 9**. Copy the development mode URL into your web browser.  When you see the login screen, enter your CloudCoder username and password and you should be in business.
