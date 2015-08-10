@@ -4,9 +4,7 @@ CloudCoder consists of a number of Eclipse projects.
 
 **CloudCoder** - this is the webapp, which is implemented in GWT.  It includes both the client-side and server-side code.
 
-**CloudCoderBuilder** - old implementation of the builder, which is the component that builds and tests submissions.  Obsolete, will be removed in the future.
-
-**CloudCoderBuilder2** - new implementatino of the builder.
+**CloudCoderBuilder2** - implementation of the builder, which is the component that builds and tests submissions.  (This is the second implementation of the builder, hence the "2".)
 
 **CloudCoderJetty** - the [Jetty](http://www.eclipse.org/jetty/) web application server and support code.
 
