@@ -124,7 +124,7 @@ There are a few things to be aware of when writing regular expressions:
 HELLO
 GOODBYE
 ```
-The output will be joined into `HELLO GOODBYE ` (notice that there is a space after `GOODBYE`). To match this output, you can use the regular expression ^HELLO GOODBYE $j (again, make sure to leave a space between GOODBYE and $j).
+The output will be joined into `HELLO GOODBYE ` (notice that there is a space after `GOODBYE`). To match this output, you can use the regular expression `^HELLO GOODBYE $j` (make sure to leave a space between GOODBYE and $j).
 
 The regular expression syntax supported is the one supported by the
 [java.util.regex.Pattern](http://docs.oracle.com/javase/6/docs/api/java/util/regex/Pattern.html)
