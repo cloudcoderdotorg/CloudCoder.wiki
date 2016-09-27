@@ -119,6 +119,12 @@ There are a few things to be aware of when writing regular expressions:
   whitespace is also a good idea.
 * If the regular expression ends in $i, then matching will be
   case-insensitive. (Note that the $ is an end-of-line anchor.)
+* If the regular expression ends in $j, multi-line output will be joined into a single line; each line will be separated by a single space. For example, if the output of the program is
+```
+HELLO
+GOODBYE
+```
+The output will be joined into `HELLO GOODBYE ` (notice that there is a space after `GOODBYE`). To match this output, you can use the regular expression ^HELLO GOODBYE $j
 
 The regular expression syntax supported is the one supported by the
 [java.util.regex.Pattern](http://docs.oracle.com/javase/6/docs/api/java/util/regex/Pattern.html)
