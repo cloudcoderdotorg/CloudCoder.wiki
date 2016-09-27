@@ -61,6 +61,8 @@ certificate is issued.  Generally, the process will involve
 4. receiving the certificate, and 
 5. installing the certificate
 
+**Suggestion:** You can use a script called CertBot (https://certbot.eff.org) to greatly simplify this process. It automatically installs a Let's Encrypt certificate (https://letsencrypt.org) on the webserver after asking a few questions.
+
 The certificate authority will have instructions on how to do steps
 1-4.  (Your IT department may be able to take care of this for you.)
 **Important**: when consulting the instructions from your certificate
@@ -98,3 +100,5 @@ the command
 ```bash
 sudo service apache2 restart
 ```
+
+After you have installed the certificate and restarted Apache, you can test your SSL configuration here: https://www.ssllabs.com/ssltest/analyze.html
